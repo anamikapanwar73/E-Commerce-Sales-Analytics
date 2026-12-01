@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Login — E-Commerce Sales Analytics</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{ --bg:#0E1420; --surface:#161E2E; --surface-2:#1C2740; --border:#26314A;
+         --text:#E7ECF5; --text-dim:#8792A8; --accent:#F2A63A; --rose:#E8637A; }
+  *{box-sizing:border-box;}
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:'IBM Plex Sans',sans-serif;
+        min-height:100vh; display:flex; align-items:center; justify-content:center; }
+  .card{ background:var(--surface); border:1px solid var(--border); border-radius:6px;
+         padding:36px 34px; width:340px; }
+  .brand{ font-family:'Fraunces',serif; font-size:24px; margin-bottom:4px; }
+  .brand span{ color:var(--accent); }
+  .sub{ color:var(--text-dim); font-size:13px; margin-bottom:22px; }
+  .field{ margin-bottom:16px; }
+  .field label{ display:block; font-size:12px; color:var(--text-dim); margin-bottom:5px; }
+  .field input{ width:100%; background:var(--surface-2); border:1px solid var(--border); color:var(--text);
+                padding:10px 12px; border-radius:4px; font-family:inherit; font-size:14px; }
+  .field input:focus{ outline:1px solid var(--accent); }
+  .btn{ width:100%; background:var(--accent); color:#14202E; border:none; padding:10px;
+        border-radius:4px; font-weight:600; font-size:14px; cursor:pointer; font-family:inherit; }
+  .hint{ margin-top:16px; font-size:12px; color:var(--text-dim); text-align:center; }
+  .flash{ background:rgba(232,99,122,0.15); color:var(--rose); border:1px solid rgba(232,99,122,0.3);
+          padding:10px 14px; border-radius:4px; font-size:13px; margin-bottom:16px; }
+</style>
+</head>
+<body>
+  <div class="card">
+    <div class="brand">E-Commerce <span>·</span> Sales Analytics</div>
+    <div class="sub">Admin login to E-Commerce Sales Dashboard</div>
+    {% with messages = get_flashed_messages() %}
+      {% if messages %}{% for m in messages %}<div class="flash">{{ m }}</div>{% endfor %}{% endif %}
+    {% endwith %}
+    <form method="POST">
+      <div class="field"><label>Username</label><input type="text" name="username" required autofocus></div>
+      <div class="field"><label>Password</label><input type="password" name="password" required></div>
+      <button type="submit" class="btn">Login</button>
+    </form>
+  </div>
+</body>
+</html>

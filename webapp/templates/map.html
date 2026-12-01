@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Map Columns — E-Commerce Sales Analytics</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{ --bg:#0E1420; --surface:#161E2E; --surface-2:#1C2740; --border:#26314A;
+         --text:#E7ECF5; --text-dim:#8792A8; --accent:#F2A63A; --green:#4FD1A5; --rose:#E8637A; }
+  *{box-sizing:border-box;}
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:'IBM Plex Sans',sans-serif; }
+  header{ padding:20px 36px; border-bottom:1px solid var(--border); display:flex;
+          justify-content:space-between; align-items:center; }
+  .brand{ font-family:'Fraunces',serif; font-size:22px; }
+  .brand span{ color:var(--accent); }
+  nav a{ color:var(--text-dim); text-decoration:none; margin-left:20px; font-size:14px; }
+  nav a:hover, nav a.active{ color:var(--accent); }
+  main{ max-width:700px; margin:40px auto; padding:0 20px; }
+  h2{ font-family:'Fraunces',serif; font-weight:500; }
+
+  .tabs{ display:flex; gap:6px; margin-bottom:0; border-bottom:1px solid var(--border); }
+  .tab-btn{ background:transparent; border:none; color:var(--text-dim); padding:10px 18px;
+        font-family:inherit; font-size:13px; font-weight:600; cursor:pointer; border-bottom:2px solid transparent; }
+  .tab-btn.active{ color:var(--accent); border-bottom-color:var(--accent); }
+  .tab-panel{ display:none; background:var(--surface); border:1px solid var(--border); border-top:none;
+        border-radius:0 0 6px 6px; padding:26px; }
+  .tab-panel.active{ display:block; }
+
+  label{ display:block; font-size:13px; color:var(--text-dim); margin-bottom:6px; margin-top:16px; }
+  select, input[type=file], input[type=text], input[type=number], input[type=date]{
+        width:100%; background:var(--surface-2); border:1px solid var(--border);
+        color:var(--text); padding:10px; border-radius:4px; font-family:inherit; font-size:14px; }
+  .btn{ margin-top:22px; background:var(--accent); color:#14202E; border:none; padding:10px 20px;
+        border-radius:4px; font-weight:600; cursor:pointer; font-family:inherit; }
+  .flash{ padding:10px 14px; border-radius:4px; font-size:13px; margin-bottom:18px; }
+  .flash.ok{ background:rgba(79,209,165,0.15); color:var(--green); border:1px solid rgba(79,209,165,0.3); }
+  .flash.err{ background:rgba(232,99,122,0.15); color:var(--rose); border:1px solid rgba(232,99,122,0.3); }
+  .hint{ font-size:12px; color:var(--text-dim); margin-top:6px; line-height:1.6; }
+  .format-badges{ display:flex; gap:8px; margin:10px 0 0; }
+  .format-badges span{ background:var(--surface-2); border:1px solid var(--border); color:var(--text-dim);
+        padding:4px 10px; border-radius:12px; font-size:11px; }
+  .manual-fields{ display:grid; grid-template-columns:1fr 1fr; gap:0 16px; }
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">E-Commerce <span>·</span> Sales Analytics</div>
+  <nav>
+    <a href="/">Dashboard</a>
+    <a href="/insights">Insights</a>
+    <a href="/upload" class="active">Upload Data</a>
+    <a href="/logout">Logout ({{ username }})</a>
+  </nav>
+</header>
+<main style="max-width:900px">
+  <h2>Match your columns</h2>
+  <p class="hint">Your file has <b>{{ total }}</b> rows. Tell the app which of <i>your</i> columns means what.
+  We guessed what we could — please check every box.</p>
+  {% with messages = get_flashed_messages() %}{% if messages %}{% for m in messages %}
+    <div class="flash err">{{ m }}</div>{% endfor %}{% endif %}{% endwith %}
+
+  <div style="overflow-x:auto;background:var(--surface);border:1px solid var(--border);border-radius:6px;padding:10px;">
+    <table style="border-collapse:collapse;font-size:12px;width:100%">
+      <tr>{% for c in columns %}<th style="text-align:left;padding:6px 10px;color:var(--accent);border-bottom:1px solid var(--border)">{{ c }}</th>{% endfor %}</tr>
+      {% for row in preview %}<tr>{% for v in row %}<td style="padding:6px 10px;color:var(--text-dim)">{{ v[:30] }}</td>{% endfor %}</tr>{% endfor %}
+    </table>
+  </div>
+
+  <form method="POST" style="background:var(--surface);border:1px solid var(--border);border-radius:6px;padding:10px 26px 26px;margin-top:20px">
+    <div class="manual-fields">
+    {% for key, label, required, guess in fields %}
+      <div>
+        <label>{{ label }} {% if required %}<span style="color:var(--rose)">*</span>{% else %}<span>(optional)</span>{% endif %}</label>
+        <select name="map_{{ key }}">
+          <option value="">{% if required %}— choose —{% else %}— not in my file —{% endif %}</option>
+          {% for c in columns %}<option value="{{ c }}" {{ 'selected' if c == guess else '' }}>{{ c }}</option>{% endfor %}
+        </select>
+      </div>
+    {% endfor %}
+    </div>
+    <label style="display:flex;gap:8px;align-items:center;margin-top:24px;color:var(--text)">
+      <input type="checkbox" name="replace" value="yes" checked style="width:auto">
+      Remove the existing sample data first (recommended, so the dashboard shows only your data)
+    </label>
+    <button class="btn" type="submit">Import &amp; show dashboard</button>
+    <a href="/upload" style="color:var(--text-dim);margin-left:16px;font-size:13px">Cancel</a>
+  </form>
+</main>
+</body>
+</html>

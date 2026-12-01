@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>E-Commerce Sales Analytics</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<style>
+  :root{
+    --bg:#0E1420; --surface:#161E2E; --surface-2:#1C2740; --border:#26314A;
+    --text:#E7ECF5; --text-dim:#8792A8; --accent:#F2A63A; --accent-soft:rgba(242,166,58,0.14);
+    --blue:#5B8DEF; --rose:#E8637A; --green:#4FD1A5; --radius:3px;
+  }
+  *{box-sizing:border-box;}
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:'IBM Plex Sans',sans-serif; -webkit-font-smoothing:antialiased; }
+  header{ padding:20px 36px; border-bottom:1px solid var(--border); display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:16px; }
+  .brand{ font-family:'Fraunces',serif; font-size:24px; font-weight:500; }
+  .brand span{ color:var(--accent); }
+  .subtitle{ color:var(--text-dim); font-size:13px; margin-top:4px; }
+  nav a{ color:var(--text-dim); text-decoration:none; margin-left:20px; font-size:14px; }
+  nav a:hover{ color:var(--accent); }
+  .filters{ display:flex; gap:10px; flex-wrap:wrap; align-items:flex-end; padding:16px 36px; border-bottom:1px solid var(--border); }
+  .filters label{ font-size:11px; color:var(--text-dim); display:block; margin-bottom:3px; }
+  select, input[type=date]{ background:var(--surface-2); border:1px solid var(--border); color:var(--text);
+        padding:7px 10px; border-radius:var(--radius); font-family:inherit; font-size:13px; min-width:120px; }
+  select:focus, input:focus{ outline:1px solid var(--accent); }
+  #resetBtn{ background:transparent; border:1px solid var(--border); color:var(--text-dim); padding:7px 12px;
+        border-radius:var(--radius); cursor:pointer; font-size:12px; font-family:inherit; }
+  #resetBtn:hover{ color:var(--text); border-color:var(--accent); }
+  main{ padding:28px 36px 60px; max-width:1400px; margin:0 auto; }
+  .kpi-row{ display:grid; grid-template-columns:repeat(5,1fr); gap:14px; margin-bottom:26px; }
+  .kpi{ background:var(--surface); border:1px solid var(--border); border-radius:var(--radius); padding:16px 18px; }
+  .kpi .label{ font-size:12px; color:var(--text-dim); }
+  .kpi .value{ font-family:'Fraunces',serif; font-size:26px; margin-top:6px; font-weight:500; }
+  .kpi.accent .value{ color:var(--accent); }
+  .grid{ display:grid; grid-template-columns:2fr 1fr; gap:16px; margin-bottom:16px; }
+  .grid.thirds{ grid-template-columns:1fr 1fr; }
+  .panel{ background:var(--surface); border:1px solid var(--border); border-radius:var(--radius); padding:18px 20px; }
+  .panel h3{ margin:0 0 14px; font-size:13px; font-weight:600; color:var(--text-dim); }
+  .chart-wrap{ position:relative; height:260px; }
+  .chart-wrap.tall{ height:320px; }
+  table{ width:100%; border-collapse:collapse; font-size:13px; }
+  th{ text-align:left; color:var(--text-dim); font-weight:500; padding:6px 8px; border-bottom:1px solid var(--border); font-size:11px; }
+  td{ padding:8px 8px; border-bottom:1px solid rgba(38,49,74,0.5); }
+  tr:last-child td{ border-bottom:none; }
+  .num{ font-family:'IBM Plex Mono',monospace; text-align:right; }
+  .loading-dim{ opacity:0.4; transition:opacity 0.15s; }
+  @media (max-width:900px){ .kpi-row{ grid-template-columns:repeat(2,1fr);} .grid,.grid.thirds{ grid-template-columns:1fr;} }
+  .chips{ display:flex; gap:8px; flex-wrap:wrap; align-items:center; padding:10px 36px; min-height:44px; border-bottom:1px solid var(--border); font-size:12px; color:var(--text-dim); }
+  .chip{ background:rgba(242,166,58,0.15); color:var(--accent); border:1px solid rgba(242,166,58,0.4);
+         border-radius:14px; padding:3px 6px 3px 12px; cursor:pointer; font-size:12px; }
+  .chip b{ margin-left:6px; padding:0 5px; }
+  .chip:hover{ background:rgba(242,166,58,0.3); }
+  .panel h3{ display:flex; justify-content:space-between; align-items:center; }
+  .toggle{ display:flex; gap:4px; }
+  .toggle button{ background:transparent; border:1px solid var(--border); color:var(--text-dim); font-size:11px;
+         padding:2px 9px; border-radius:10px; cursor:pointer; font-family:inherit; }
+  .toggle button.on{ color:var(--accent); border-color:var(--accent); }
+  tbody tr.click{ cursor:pointer; }
+  tbody tr.click:hover td{ background:var(--surface-2); }
+</style>
+</head>
+<body>
+
+<header>
+  <div>
+    <div class="brand">E-Commerce <span>·</span> Sales Analytics</div>
+    <div class="subtitle" id="dateRangeLabel">Loading data range…</div>
+  </div>
+  <nav>
+    <a href="/">Dashboard</a>
+    <a href="/insights">Insights</a>
+    <a href="/upload">Upload Data</a>
+    <a href="/logout">Logout ({{ username }})</a>
+  </nav>
+</header>
+
+<div class="filters">
+  <div><label for="startDate">From</label><input type="date" id="startDate" /></div>
+  <div><label for="endDate">To</label><input type="date" id="endDate" /></div>
+  <div><label for="regionFilter">Region</label><select id="regionFilter"><option value="">All regions</option></select></div>
+  <div><label for="categoryFilter">Category</label><select id="categoryFilter"><option value="">All categories</option></select></div>
+  <div><label for="channelFilter">Channel</label><select id="channelFilter"><option value="">All channels</option></select></div>
+  <div><label for="currencySel">Currency</label><select id="currencySel" style="min-width:80px"><option>₹</option><option>$</option><option>€</option><option>£</option></select></div>
+  <button id="resetBtn">Reset</button>
+</div>
+<div class="chips" id="chips"></div>
+
+<main id="mainContent">
+  <div class="kpi-row">
+    <div class="kpi accent"><div class="label">Total Revenue</div><div class="value" id="kpiRevenue">—</div></div>
+    <div class="kpi"><div class="label">Total Orders</div><div class="value" id="kpiOrders">—</div></div>
+    <div class="kpi"><div class="label">Avg Order Value</div><div class="value" id="kpiAOV">—</div></div>
+    <div class="kpi"><div class="label">Total Profit</div><div class="value" id="kpiProfit">—</div></div>
+    <div class="kpi"><div class="label">Active Customers</div><div class="value" id="kpiCustomers">—</div></div>
+  </div>
+
+  <div class="grid">
+    <div class="panel"><h3><span>Monthly Revenue Trend <small style="font-weight:400">· click a point to filter</small></span><span class="toggle" data-chart="monthly"><button class="on" data-v="line">Line</button><button data-v="bar">Bar</button></span></h3><div class="chart-wrap tall"><canvas id="monthlyChart"></canvas></div></div>
+    <div class="panel"><h3><span>Revenue by Category <small style="font-weight:400">· click to filter</small></span><span class="toggle" data-chart="category"><button class="on" data-v="bar">Bar</button><button data-v="doughnut">Donut</button></span></h3><div class="chart-wrap tall"><canvas id="categoryChart"></canvas></div></div>
+  </div>
+
+  <div class="grid thirds">
+    <div class="panel"><h3><span>Revenue by Region <small style="font-weight:400">· click to filter</small></span></h3><div class="chart-wrap"><canvas id="regionChart"></canvas></div></div>
+    <div class="panel"><h3><span>Revenue by Channel <small style="font-weight:400">· click to filter</small></span></h3><div class="chart-wrap"><canvas id="channelChart"></canvas></div></div>
+  </div>
+
+  <div class="grid thirds">
+    <div class="panel"><h3>Order Status Breakdown</h3><div class="chart-wrap"><canvas id="statusChart"></canvas></div></div>
+    <div class="panel"><h3>Revenue by Day of Week</h3><div class="chart-wrap"><canvas id="dowChart"></canvas></div></div>
+  </div>
+
+  <div class="grid">
+    <div class="panel">
+      <h3><span>Top 10 Products by Revenue <small style="font-weight:400">· click a row to filter its category</small></span></h3>
+      <table id="productsTable"><thead><tr><th>Product</th><th>Category</th><th style="text-align:right">Units</th><th style="text-align:right">Revenue</th></tr></thead><tbody></tbody></table>
+    </div>
+    <div class="panel">
+      <h3>Top 10 Customers by Lifetime Value</h3>
+      <table id="customersTable"><thead><tr><th>Customer</th><th>Segment</th><th style="text-align:right">Orders</th><th style="text-align:right">LTV</th></tr></thead><tbody></tbody></table>
+    </div>
+  </div>
+</main>
+
+<script>
+let CUR = '₹';
+try { CUR = localStorage.getItem('cur') || '₹'; } catch(e){}
+const fmtCurrency = n => CUR + Number(n||0).toLocaleString('en-IN', {maximumFractionDigits:0});
+const fmtNum = n => Number(n||0).toLocaleString('en-IN');
+Chart.defaults.color = '#8792A8';
+Chart.defaults.font.family = "'IBM Plex Sans', sans-serif";
+Chart.defaults.font.size = 11;
+Chart.defaults.borderColor = '#26314A';
+const palette = ['#F2A63A', '#5B8DEF', '#E8637A', '#4FD1A5', '#B48CE8', '#6BC5D2', '#D2A24C'];
+const $ = id => document.getElementById(id);
+let charts = {};
+let selMonth = null;                       // "YYYY-MM" chosen by clicking the trend chart
+let view = { monthly:'line', category:'bar' };
+function upsertChart(id, config){ if (charts[id]) charts[id].destroy(); charts[id] = new Chart($(id), config); }
+
+// ---- filters -------------------------------------------------
+function monthRange(m){                    // "2024-11" -> ["2024-11-01","2024-11-30"]
+  const [y, mo] = m.split('-').map(Number);
+  const last = new Date(y, mo, 0).getDate();
+  return [`${m}-01`, `${m}-${String(last).padStart(2,'0')}`];
+}
+function qsFor(exclude){
+  // every chart ignores ITS OWN filter, so you still see all bars while one is selected (like Power BI)
+  const p = new URLSearchParams();
+  const sd = $('startDate').value, ed = $('endDate').value;
+  const f = { region:$('regionFilter').value, category:$('categoryFilter').value, channel:$('channelFilter').value };
+  if (!(exclude === 'month' && selMonth)) { if (sd) p.set('start_date', sd); if (ed) p.set('end_date', ed); }
+  ['region','category','channel'].forEach(k => { if (f[k] && exclude !== k) p.set(k, f[k]); });
+  return p.toString();
+}
+function toggleFilter(selectId, value){
+  const el = $(selectId);
+  el.value = (el.value === value) ? '' : value;
+  loadAll();
+}
+function setMonth(m){
+  if (selMonth === m){ selMonth = null; $('startDate').value = ''; $('endDate').value = ''; }
+  else { selMonth = m; [$('startDate').value, $('endDate').value] = monthRange(m); }
+  loadAll();
+}
+function renderChips(){
+  const chips = [];
+  const add = (label, clear) => chips.push({label, clear});
+  if (selMonth) add(`Month: ${selMonth}`, () => { selMonth=null; $('startDate').value=''; $('endDate').value=''; });
+  else if ($('startDate').value || $('endDate').value) add(`Dates: ${$('startDate').value || '…'} → ${$('endDate').value || '…'}`, () => { $('startDate').value=''; $('endDate').value=''; });
+  [['regionFilter','Region'],['categoryFilter','Category'],['channelFilter','Channel']].forEach(([id, name]) => {
+    if ($(id).value) add(`${name}: ${$(id).value}`, () => { $(id).value=''; });
+  });
+  const box = $('chips');
+  if (!chips.length){ box.innerHTML = '<span>Tip: click any bar, slice or point in the charts to filter the whole dashboard.</span>'; return; }
+  box.innerHTML = '<span>Filters:</span>';
+  chips.forEach(c => {
+    const el = document.createElement('span');
+    el.className = 'chip'; el.innerHTML = `${c.label}<b>✕</b>`;
+    el.onclick = () => { c.clear(); loadAll(); };
+    box.appendChild(el);
+  });
+}
+
+async function loadFilterOptions(){
+  const data = await (await fetch('/api/filters')).json();
+  data.regions.forEach(r => $('regionFilter').insertAdjacentHTML('beforeend', `<option value="${r}">${r}</option>`));
+  data.categories.forEach(c => $('categoryFilter').insertAdjacentHTML('beforeend', `<option value="${c}">${c}</option>`));
+  data.channels.forEach(c => $('channelFilter').insertAdjacentHTML('beforeend', `<option value="${c}">${c}</option>`));
+  ['startDate','endDate'].forEach(i => { $(i).min = data.min_date; $(i).max = data.max_date; });
+  $('dateRangeLabel').textContent = `Data spans ${data.min_date} to ${data.max_date}`;
+}
+
+// ---- chart helpers ------------------------------------------
+const hoverPointer = (e, els) => { e.native.target.style.cursor = els.length ? 'pointer' : 'default'; };
+function shades(labels, base, selected){      // selected item stays bright, the rest fade
+  return labels.map((l, i) => {
+    const col = Array.isArray(base) ? base[i % base.length] : base;
+    return (!selected || l === selected) ? col : col + '55';
+  });
+}
+function shareTip(values){
+  const total = values.reduce((a,b) => a + Number(b||0), 0) || 1;
+  return { callbacks:{ label: ctx => {
+    const v = ctx.parsed.y ?? ctx.parsed.x ?? ctx.parsed;
+    return ` ${fmtCurrency(v)}  (${(v/total*100).toFixed(1)}%)`; } } };
+}
+
+async function loadAll(){
+  const main = $('mainContent');
+  main.classList.add('loading-dim');
+  renderChips();
+  const g = (path, ex) => fetch(`/api/${path}?` + qsFor(ex)).then(r => r.json());
+  const [kpis, monthly, category, region, channel, status, dow, products, customers] = await Promise.all([
+    g('kpis'), g('monthly_trend','month'), g('category_breakdown','category'), g('region_breakdown','region'),
+    g('channel_breakdown','channel'), g('status_breakdown'), g('day_of_week'), g('top_products'), g('top_customers'),
+  ]);
+
+  $('kpiRevenue').textContent = fmtCurrency(kpis.total_revenue);
+  $('kpiOrders').textContent = fmtNum(kpis.total_orders);
+  $('kpiAOV').textContent = fmtCurrency(kpis.avg_order_value);
+  $('kpiProfit').textContent = fmtCurrency(kpis.total_profit);
+  $('kpiCustomers').textContent = fmtNum(kpis.unique_customers);
+
+  // monthly trend (click = filter that month)
+  const mLabels = monthly.map(r => r.month), mVals = monthly.map(r => r.revenue);
+  upsertChart('monthlyChart', { type: view.monthly, data:{ labels:mLabels,
+    datasets:[{ label:'Revenue', data:mVals, borderColor:palette[0], tension:0.3, fill: view.monthly==='line',
+      backgroundColor: view.monthly==='line' ? 'rgba(242,166,58,0.12)' : shades(mLabels, palette[0], selMonth),
+      pointRadius: mLabels.map(l => l===selMonth ? 7 : 3),
+      pointBackgroundColor: shades(mLabels, palette[0], selMonth) }] },
+    options:{ responsive:true, maintainAspectRatio:false, onHover:hoverPointer,
+      onClick:(e, els) => { if (els.length) setMonth(mLabels[els[0].index]); },
+      plugins:{legend:{display:false}, tooltip:shareTip(mVals)},
+      scales:{ y:{ ticks:{ callback:v=>fmtCurrency(v) } } } } });
+
+  // category (click = filter category)
+  const cLabels = category.map(r => r.category), cVals = category.map(r => r.revenue), selC = $('categoryFilter').value;
+  const horiz = view.category === 'bar';
+  upsertChart('categoryChart', { type: view.category, data:{ labels:cLabels,
+    datasets:[{ label:'Revenue', data:cVals, backgroundColor: shades(cLabels, horiz ? palette[1] : palette, selC) }] },
+    options:{ responsive:true, maintainAspectRatio:false, indexAxis: horiz ? 'y' : undefined, onHover:hoverPointer,
+      onClick:(e, els) => { if (els.length) toggleFilter('categoryFilter', cLabels[els[0].index]); },
+      plugins:{legend:{display:!horiz, position:'bottom', labels:{boxWidth:10}}, tooltip:shareTip(cVals)},
+      scales: horiz ? { x:{ ticks:{ callback:v=>fmtCurrency(v) } } } : {} } });
+
+  // region (click = filter region)
+  const rLabels = region.map(r => r.region), rVals = region.map(r => r.revenue), selR = $('regionFilter').value;
+  upsertChart('regionChart', { type:'doughnut', data:{ labels:rLabels,
+    datasets:[{ data:rVals, backgroundColor: shades(rLabels, palette, selR), borderColor:'#161E2E' }] },
+    options:{ responsive:true, maintainAspectRatio:false, onHover:hoverPointer,
+      onClick:(e, els) => { if (els.length) toggleFilter('regionFilter', rLabels[els[0].index]); },
+      plugins:{legend:{position:'bottom', labels:{boxWidth:10}}, tooltip:shareTip(rVals)} } });
+
+  // channel (click = filter channel)
+  const hLabels = channel.map(r => r.channel), hVals = channel.map(r => r.revenue), selH = $('channelFilter').value;
+  upsertChart('channelChart', { type:'bar', data:{ labels:hLabels,
+    datasets:[{ label:'Revenue', data:hVals, backgroundColor: shades(hLabels, palette[2], selH) }] },
+    options:{ responsive:true, maintainAspectRatio:false, onHover:hoverPointer,
+      onClick:(e, els) => { if (els.length) toggleFilter('channelFilter', hLabels[els[0].index]); },
+      plugins:{legend:{display:false}, tooltip:shareTip(hVals)},
+      scales:{ y:{ ticks:{ callback:v=>fmtCurrency(v) } } } } });
+
+  upsertChart('statusChart', { type:'doughnut', data:{ labels: status.map(r=>r.status),
+    datasets:[{ data: status.map(r=>r.orders), backgroundColor:[palette[3], palette[2], palette[4], palette[0]], borderColor:'#161E2E' }] },
+    options:{ responsive:true, maintainAspectRatio:false, plugins:{legend:{position:'bottom', labels:{boxWidth:10}}} } });
+
+  upsertChart('dowChart', { type:'bar', data:{ labels: dow.map(r=>r.day_of_week.slice(0,3)),
+    datasets:[{ label:'Revenue', data: dow.map(r=>r.revenue), backgroundColor: palette[5] }] },
+    options:{ responsive:true, maintainAspectRatio:false, plugins:{legend:{display:false}, tooltip:shareTip(dow.map(r=>r.revenue))},
+      scales:{ y:{ ticks:{ callback:v=>fmtCurrency(v) } } } } });
+
+  const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  $('productsTable').querySelector('tbody').innerHTML = products.map(p =>
+    `<tr class="click" data-cat="${esc(p.category)}"><td>${esc(p.product_name)}</td><td>${esc(p.category)}</td><td class="num">${fmtNum(p.units_sold)}</td><td class="num">${fmtCurrency(p.revenue)}</td></tr>`).join('');
+  $('productsTable').querySelectorAll('tr.click').forEach(tr => tr.onclick = () => toggleFilter('categoryFilter', tr.dataset.cat));
+  $('customersTable').querySelector('tbody').innerHTML = customers.map(c =>
+    `<tr><td>${esc(c.customer_name)}</td><td>${esc(c.segment)}</td><td class="num">${fmtNum(c.total_orders)}</td><td class="num">${fmtCurrency(c.lifetime_value)}</td></tr>`).join('');
+
+  main.classList.remove('loading-dim');
+}
+
+// manual date change clears the "month" selection
+['startDate','endDate'].forEach(i => $(i).addEventListener('change', () => { selMonth = null; loadAll(); }));
+['regionFilter','categoryFilter','channelFilter'].forEach(i => $(i).addEventListener('change', loadAll));
+$('resetBtn').addEventListener('click', () => {
+  selMonth = null;
+  ['startDate','endDate','regionFilter','categoryFilter','channelFilter'].forEach(i => $(i).value = '');
+  loadAll();
+});
+$('currencySel').value = CUR;
+$('currencySel').addEventListener('change', e => { CUR = e.target.value; try { localStorage.setItem('cur', CUR); } catch(err){} loadAll(); });
+document.querySelectorAll('.toggle').forEach(box => box.addEventListener('click', e => {
+  if (e.target.tagName !== 'BUTTON') return;
+  view[box.dataset.chart] = e.target.dataset.v;
+  box.querySelectorAll('button').forEach(b => b.classList.toggle('on', b === e.target));
+  loadAll();
+}));
+
+(async function init(){ await loadFilterOptions(); await loadAll(); })();
+</script>
+</body>
+</html>

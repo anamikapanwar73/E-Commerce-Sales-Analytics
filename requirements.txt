@@ -1,0 +1,6 @@
+Flask
+Flask-Login
+PyMySQL
+pandas
+openpyxl
+xlrd

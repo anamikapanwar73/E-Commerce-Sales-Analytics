@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Upload Data — E-Commerce Sales Analytics</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{ --bg:#0E1420; --surface:#161E2E; --surface-2:#1C2740; --border:#26314A;
+         --text:#E7ECF5; --text-dim:#8792A8; --accent:#F2A63A; --green:#4FD1A5; --rose:#E8637A; }
+  *{box-sizing:border-box;}
+  body{ margin:0; background:var(--bg); color:var(--text); font-family:'IBM Plex Sans',sans-serif; }
+  header{ padding:20px 36px; border-bottom:1px solid var(--border); display:flex;
+          justify-content:space-between; align-items:center; }
+  .brand{ font-family:'Fraunces',serif; font-size:22px; }
+  .brand span{ color:var(--accent); }
+  nav a{ color:var(--text-dim); text-decoration:none; margin-left:20px; font-size:14px; }
+  nav a:hover, nav a.active{ color:var(--accent); }
+  main{ max-width:700px; margin:40px auto; padding:0 20px; }
+  h2{ font-family:'Fraunces',serif; font-weight:500; }
+
+  .tabs{ display:flex; gap:6px; margin-bottom:0; border-bottom:1px solid var(--border); }
+  .tab-btn{ background:transparent; border:none; color:var(--text-dim); padding:10px 18px;
+        font-family:inherit; font-size:13px; font-weight:600; cursor:pointer; border-bottom:2px solid transparent; }
+  .tab-btn.active{ color:var(--accent); border-bottom-color:var(--accent); }
+  .tab-panel{ display:none; background:var(--surface); border:1px solid var(--border); border-top:none;
+        border-radius:0 0 6px 6px; padding:26px; }
+  .tab-panel.active{ display:block; }
+
+  label{ display:block; font-size:13px; color:var(--text-dim); margin-bottom:6px; margin-top:16px; }
+  select, input[type=file], input[type=text], input[type=number], input[type=date]{
+        width:100%; background:var(--surface-2); border:1px solid var(--border);
+        color:var(--text); padding:10px; border-radius:4px; font-family:inherit; font-size:14px; }
+  .btn{ margin-top:22px; background:var(--accent); color:#14202E; border:none; padding:10px 20px;
+        border-radius:4px; font-weight:600; cursor:pointer; font-family:inherit; }
+  .flash{ padding:10px 14px; border-radius:4px; font-size:13px; margin-bottom:18px; }
+  .flash.ok{ background:rgba(79,209,165,0.15); color:var(--green); border:1px solid rgba(79,209,165,0.3); }
+  .flash.err{ background:rgba(232,99,122,0.15); color:var(--rose); border:1px solid rgba(232,99,122,0.3); }
+  .hint{ font-size:12px; color:var(--text-dim); margin-top:6px; line-height:1.6; }
+  .format-badges{ display:flex; gap:8px; margin:10px 0 0; }
+  .format-badges span{ background:var(--surface-2); border:1px solid var(--border); color:var(--text-dim);
+        padding:4px 10px; border-radius:12px; font-size:11px; }
+  .manual-fields{ display:grid; grid-template-columns:1fr 1fr; gap:0 16px; }
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">E-Commerce <span>·</span> Sales Analytics</div>
+  <nav>
+    <a href="/">Dashboard</a>
+    <a href="/insights">Insights</a>
+    <a href="/upload" class="active">Upload Data</a>
+    <a href="/logout">Logout ({{ username }})</a>
+  </nav>
+</header>
+<main>
+  <h2>Upload Data</h2>
+  {% with messages = get_flashed_messages() %}
+    {% if messages %}{% for m in messages %}
+      <div class="flash {{ 'ok' if 'Success' in m else 'err' }}">{{ m }}</div>
+    {% endfor %}{% endif %}
+  {% endwith %}
+
+  <div class="tabs">
+    <button type="button" class="tab-btn active" data-tab="multiTab">Many Files / Folder / Sheets</button>
+    <button type="button" class="tab-btn" data-tab="fileTab">Single File</button>
+    <button type="button" class="tab-btn" data-tab="manualTab">Add Manually</button>
+    <button type="button" class="tab-btn" data-tab="sqlTab">Import SQL File</button>
+  </div>
+
+  <div id="multiTab" class="tab-panel active">
+    <form method="POST" enctype="multipart/form-data">
+      <input type="hidden" name="mode" value="multi">
+      <label>Choose files (hold Ctrl to select many; every sheet inside each Excel is read)</label>
+      <input type="file" name="files" accept=".csv,.xlsx,.xls,.json" multiple>
+      <label>...or choose a whole folder (all files and sub-folders inside)</label>
+      <input type="file" name="folder" webkitdirectory directory multiple>
+      <div class="hint">
+        No column setup needed. The app finds the date, price, quantity, customer, product, category and region
+        columns by itself, then <b>cleans the data</b> (removes duplicates, fixes dates and currency symbols,
+        drops bad rows) and shows an <b>insights report</b>.
+      </div>
+      <label style="display:flex;gap:8px;align-items:center;color:var(--text)">
+        <input type="checkbox" name="replace" value="yes" checked style="width:auto">
+        Remove the existing sample data first (recommended)
+      </label>
+      <button type="submit" class="btn">Upload, Clean &amp; Analyse</button>
+    </form>
+  </div>
+
+  <div id="fileTab" class="tab-panel">
+    <form method="POST" enctype="multipart/form-data">
+      <input type="hidden" name="mode" value="file">
+      <label>Which table are you uploading to?</label>
+      <select name="table" required>
+        {% for t in file_tables %}<option value="{{ t }}">{% if t == 'sales' %}Sales sheet — any file, you map the columns (recommended){% else %}{{ t }}{% endif %}</option>{% endfor %}
+      </select>
+
+      <label>File</label>
+      <input type="file" name="data_file" accept=".csv,.xlsx,.xls,.json" required>
+      <div class="format-badges"><span>.CSV</span><span>.XLSX</span><span>.XLS</span><span>.JSON</span></div>
+
+      <div class="hint">
+        <b>Sales sheet</b> (easiest): one row per product sold. Needed columns: order_id, order_date, customer_name,
+        product_name, category, quantity, unit_price. Optional: region, channel, status, payment_method, unit_cost, discount_pct.
+        After upload you will pick which of your columns matches each field, so ANY column names work.
+        <a href="{{ url_for('sales_template') }}" style="color:var(--accent)">Download sample Excel</a><br><br>
+        For the other tables, column headers (or JSON keys) must be:<br>
+        <b>customers:</b> customer_id, customer_name, segment, region, country, signup_date<br>
+        <b>products:</b> product_id, product_name, category, unit_cost, unit_price<br>
+        <b>orders:</b> order_id, customer_id, order_date, channel, payment_method, status, order_total<br>
+        <b>order_items:</b> order_item_id, order_id, product_id, quantity, unit_price, discount_pct, line_total
+      </div>
+
+      <button type="submit" class="btn">Upload File</button>
+    </form>
+  </div>
+
+  <div id="manualTab" class="tab-panel">
+    <form method="POST">
+      <input type="hidden" name="mode" value="manual">
+      <label>Which table?</label>
+      <select id="manualTableSelect" name="manual_table" onchange="showManualFields()" required>
+        {% for t in tables %}<option value="{{ t }}">{{ t }}</option>{% endfor %}
+      </select>
+
+      <div id="manualFieldsContainer" class="manual-fields"></div>
+
+      <button type="submit" class="btn">Add Record</button>
+    </form>
+  </div>
+
+  <div id="sqlTab" class="tab-panel">
+    <form method="POST" enctype="multipart/form-data">
+      <input type="hidden" name="mode" value="sql">
+      <label>SQL file (.sql)</label>
+      <input type="file" name="sql_file" accept=".sql" required>
+      <div class="hint">
+        Upload a .sql file containing INSERT statements (e.g. exported from HeidiSQL,
+        MySQL Workbench, or phpMyAdmin). Each statement in the file will be executed
+        directly against the database — make sure it matches the existing table structure
+        (customers, products, orders, order_items).
+      </div>
+      <button type="submit" class="btn">Run SQL File</button>
+    </form>
+  </div>
+</main>
+
+<script>
+  const tableColumns = {{ table_columns | tojson }};
+  const dateCols = ["signup_date", "order_date"];
+  const numberCols = ["unit_cost", "unit_price", "quantity", "discount_pct", "line_total", "order_total"];
+
+  function showManualFields(){
+    const table = document.getElementById('manualTableSelect').value;
+    const columns = tableColumns[table] || [];
+    const container = document.getElementById('manualFieldsContainer');
+    container.innerHTML = columns.map(col => {
+      const type = dateCols.includes(col) ? 'date' : (numberCols.includes(col) ? 'number' : 'text');
+      const step = type === 'number' ? ' step="any"' : '';
+      return `<div><label>${col}</label><input type="${type}" name="field_${col}"${step} required></div>`;
+    }).join('');
+  }
+
+  document.querySelectorAll('.tab-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+      document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
+      btn.classList.add('active');
+      document.getElementById(btn.dataset.tab).classList.add('active');
+    });
+  });
+
+  showManualFields();
+</script>
+</body>
+</html>

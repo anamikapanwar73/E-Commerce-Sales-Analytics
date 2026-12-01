@@ -1,0 +1,61 @@
+product_id,product_name,category,unit_cost,unit_price
+PROD0001,Wireless Earbuds,Electronics,93.46,155.88
+PROD0002,Bluetooth Speaker,Electronics,96.45,221.41
+PROD0003,Smartwatch,Electronics,101.96,237.17
+PROD0004,Laptop Stand,Electronics,83.18,180.45
+PROD0005,USB-C Hub,Electronics,93.89,249.31
+PROD0006,Power Bank,Electronics,82.58,108.69
+PROD0007,Webcam,Electronics,70.84,188.37
+PROD0008,Mechanical Keyboard,Electronics,88.22,158.56
+PROD0009,Wireless Mouse,Electronics,56.17,155.4
+PROD0010,Monitor,Electronics,47.72,74.03
+PROD0011,Men's T-Shirt,Clothing,105.78,232.34
+PROD0012,Women's Dress,Clothing,49.09,121.62
+PROD0013,Denim Jeans,Clothing,42.76,95.95
+PROD0014,Hoodie,Clothing,88.83,191.81
+PROD0015,Running Shoes,Clothing,100.17,174.06
+PROD0016,Winter Jacket,Clothing,111.92,150.08
+PROD0017,Formal Shirt,Clothing,75.29,112.2
+PROD0018,Yoga Pants,Clothing,16.15,39.98
+PROD0019,Baseball Cap,Clothing,41.55,92.39
+PROD0020,Socks Pack,Clothing,44.91,75.69
+PROD0021,Air Fryer,Home & Kitchen,112.51,248.17
+PROD0022,Coffee Maker,Home & Kitchen,136.97,329.89
+PROD0023,Blender,Home & Kitchen,100.58,186.54
+PROD0024,Non-stick Pan Set,Home & Kitchen,30.43,75.28
+PROD0025,Vacuum Cleaner,Home & Kitchen,39.25,61.67
+PROD0026,Bed Sheet Set,Home & Kitchen,81.47,109.95
+PROD0027,Table Lamp,Home & Kitchen,147.69,406.3
+PROD0028,Storage Bins,Home & Kitchen,91.35,231.35
+PROD0029,Knife Set,Home & Kitchen,126.45,307.16
+PROD0030,Cushion Cover,Home & Kitchen,64.88,121.63
+PROD0031,Face Serum,Beauty,100.8,240.81
+PROD0032,Sunscreen SPF50,Beauty,29.26,63.4
+PROD0033,Shampoo,Beauty,127.07,175.55
+PROD0034,Lipstick,Beauty,43.34,109.62
+PROD0035,Perfume,Beauty,12.62,25.19
+PROD0036,Hair Dryer,Beauty,74.05,149.17
+PROD0037,Moisturizer,Beauty,142.5,382.43
+PROD0038,Face Mask Pack,Beauty,38.88,90.41
+PROD0039,Nail Polish Set,Beauty,61.56,104.28
+PROD0040,Makeup Brush Set,Beauty,81.91,159.9
+PROD0041,Yoga Mat,Sports & Outdoors,46.87,116.99
+PROD0042,Dumbbell Set,Sports & Outdoors,60.39,107.1
+PROD0043,Cycling Helmet,Sports & Outdoors,81.89,223.87
+PROD0044,Camping Tent,Sports & Outdoors,19.12,40.09
+PROD0045,Water Bottle,Sports & Outdoors,56.31,144.51
+PROD0046,Resistance Bands,Sports & Outdoors,93.52,213.05
+PROD0047,Running Shorts,Sports & Outdoors,44.53,75.95
+PROD0048,Backpack,Sports & Outdoors,121.34,204.22
+PROD0049,Fitness Tracker,Sports & Outdoors,89.71,178.67
+PROD0050,Football,Sports & Outdoors,102.92,171.12
+PROD0051,Fiction Novel,Books,102.42,251.52
+PROD0052,Self-Help Book,Books,80.39,186.23
+PROD0053,Cookbook,Books,149.02,263.75
+PROD0054,Children's Story Book,Books,6.53,8.57
+PROD0055,Business Book,Books,14.85,28.47
+PROD0056,Building Blocks Set,Toys & Games,81.16,188.96
+PROD0057,Puzzle 1000pc,Toys & Games,55.97,133.65
+PROD0058,Remote Control Car,Toys & Games,41.52,56.1
+PROD0059,Board Game,Toys & Games,94.81,131.34
+PROD0060,Action Figure,Toys & Games,91.15,240.72

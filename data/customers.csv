@@ -1,0 +1,1201 @@
+customer_id,customer_name,segment,region,country,signup_date
+CUST00001,Patricia Smith,Corporate,South,USA,2023-10-17
+CUST00002,Patricia Patel,Corporate,Central,USA,2024-01-25
+CUST00003,Mary Smith,Consumer,South,India,2023-03-09
+CUST00004,Sarah Miller,Corporate,Central,UK,2022-01-28
+CUST00005,Charles Rodriguez,Corporate,North,Canada,2023-04-05
+CUST00006,Rohan Thomas,Consumer,South,USA,2022-06-13
+CUST00007,William Brown,Consumer,North,UK,2024-02-21
+CUST00008,Karen Rodriguez,Corporate,West,India,2022-12-19
+CUST00009,Robert Lee,Consumer,Central,Australia,2023-01-23
+CUST00010,Charles Miller,Corporate,North,India,2023-01-06
+CUST00011,Elizabeth Williams,Small Business,North,UK,2024-03-02
+CUST00012,Aarav Nguyen,Consumer,East,UK,2023-04-10
+CUST00013,David Khan,Small Business,North,India,2023-11-18
+CUST00014,Sarah Chen,Consumer,West,UK,2022-06-25
+CUST00015,Rohan Lee,Consumer,East,Australia,2023-10-18
+CUST00016,Mary Davis,Corporate,East,UK,2024-03-05
+CUST00017,Michael Silva,Small Business,East,USA,2022-03-09
+CUST00018,Richard Ali,Small Business,West,USA,2023-05-27
+CUST00019,Linda Chen,Consumer,East,Canada,2022-05-23
+CUST00020,Carlos Perez,Consumer,South,Germany,2023-03-15
+CUST00021,Thomas Jackson,Consumer,North,Australia,2022-05-22
+CUST00022,Aarav Garcia,Corporate,West,India,2022-06-06
+CUST00023,Richard Thompson,Small Business,Central,USA,2023-01-30
+CUST00024,Fatima Smith,Corporate,North,India,2023-07-21
+CUST00025,Wei Rodriguez,Corporate,East,USA,2023-07-04
+CUST00026,Jennifer Moore,Consumer,East,Germany,2023-03-22
+CUST00027,Jennifer Martin,Small Business,East,Australia,2024-02-20
+CUST00028,Karen Miller,Consumer,South,India,2023-06-04
+CUST00029,Sofia Martin,Small Business,Central,USA,2024-03-08
+CUST00030,Patricia Silva,Consumer,East,USA,2022-01-20
+CUST00031,Carlos Perez,Small Business,North,Canada,2022-09-04
+CUST00032,Robert Wang,Consumer,South,USA,2024-04-15
+CUST00033,Sarah Garcia,Consumer,Central,UK,2023-05-02
+CUST00034,Sofia Lee,Corporate,South,Canada,2022-08-05
+CUST00035,Isha Sharma,Consumer,Central,UK,2023-02-13
+CUST00036,Linda Williams,Consumer,Central,India,2022-09-11
+CUST00037,Linda Smith,Consumer,North,USA,2023-08-26
+CUST00038,Fatima Wilson,Consumer,South,USA,2022-02-02
+CUST00039,Michael Lee,Consumer,Central,India,2023-05-13
+CUST00040,Mei Jackson,Corporate,South,USA,2022-09-06
+CUST00041,Susan Anderson,Consumer,West,Australia,2023-11-06
+CUST00042,Isha Sharma,Small Business,North,USA,2022-02-25
+CUST00043,William Kim,Small Business,South,USA,2024-01-16
+CUST00044,Joseph Jones,Consumer,East,UK,2023-07-04
+CUST00045,Sofia Williams,Consumer,Central,USA,2024-06-14
+CUST00046,Sarah Nguyen,Consumer,North,Germany,2023-10-30
+CUST00047,Linda Garcia,Consumer,West,USA,2024-05-19
+CUST00048,Carlos Johnson,Consumer,North,Germany,2023-02-15
+CUST00049,Sofia Kim,Corporate,East,UK,2022-09-29
+CUST00050,Mei Lee,Corporate,West,USA,2024-01-19
+CUST00051,Michael Johnson,Consumer,Central,USA,2022-10-31
+CUST00052,Mary Johnson,Consumer,Central,Germany,2022-11-18
+CUST00053,Jennifer Johnson,Small Business,North,Australia,2023-06-28
+CUST00054,Karen Williams,Corporate,South,UK,2022-03-12
+CUST00055,Linda Perez,Consumer,Central,USA,2023-08-07
+CUST00056,Charles Perez,Consumer,East,USA,2023-11-05
+CUST00057,William Davis,Consumer,South,India,2024-01-04
+CUST00058,Joseph Wilson,Small Business,North,USA,2022-11-04
+CUST00059,Charles Brown,Consumer,South,India,2023-09-29
+CUST00060,Sofia Anderson,Small Business,South,UK,2022-05-16
+CUST00061,Joseph Nguyen,Consumer,East,India,2022-06-11
+CUST00062,Aarav Martin,Consumer,Central,USA,2024-04-06
+CUST00063,Patricia Ali,Consumer,North,Australia,2023-11-11
+CUST00064,Sarah Jones,Consumer,Central,USA,2024-01-31
+CUST00065,Michael Patel,Corporate,East,India,2022-12-18
+CUST00066,Carlos Silva,Corporate,North,India,2022-09-15
+CUST00067,David Johnson,Consumer,South,India,2024-04-29
+CUST00068,Jennifer Chen,Consumer,West,India,2022-09-26
+CUST00069,Robert Ali,Corporate,South,India,2022-04-25
+CUST00070,Barbara Perez,Consumer,West,USA,2024-05-04
+CUST00071,Barbara Ali,Small Business,North,Australia,2022-11-12
+CUST00072,Isha Davis,Corporate,East,Canada,2022-08-04
+CUST00073,Susan Thompson,Corporate,South,Australia,2024-06-14
+CUST00074,Mei Garcia,Small Business,North,USA,2024-03-30
+CUST00075,Mei Silva,Consumer,South,USA,2022-12-07
+CUST00076,Rohan Brown,Consumer,North,Australia,2024-03-17
+CUST00077,Michael Nguyen,Small Business,East,USA,2022-08-16
+CUST00078,Fatima Davis,Consumer,South,UK,2024-03-25
+CUST00079,Fatima Williams,Small Business,East,UK,2022-10-13
+CUST00080,Richard Patel,Small Business,Central,USA,2023-06-06
+CUST00081,Patricia Ali,Small Business,South,India,2022-01-29
+CUST00082,Mary Brown,Consumer,East,Canada,2022-09-29
+CUST00083,Susan Thompson,Small Business,North,UK,2022-11-18
+CUST00084,Michael Rodriguez,Consumer,West,USA,2023-08-14
+CUST00085,Sarah Patel,Corporate,South,UK,2024-04-05
+CUST00086,Isha Silva,Consumer,East,India,2022-03-13
+CUST00087,Priya Ali,Consumer,East,India,2022-05-08
+CUST00088,Richard Khan,Consumer,South,USA,2022-12-01
+CUST00089,Richard Patel,Corporate,South,India,2023-11-12
+CUST00090,Richard Lee,Corporate,East,USA,2022-11-05
+CUST00091,Mei Perez,Corporate,East,UK,2023-03-17
+CUST00092,Isha Miller,Consumer,South,India,2023-03-29
+CUST00093,Thomas Patel,Corporate,East,USA,2022-10-18
+CUST00094,Linda Patel,Consumer,South,USA,2024-02-09
+CUST00095,Linda Jackson,Corporate,North,UK,2022-02-17
+CUST00096,Charles Miller,Corporate,West,UK,2023-10-07
+CUST00097,John Sharma,Corporate,North,Canada,2022-09-07
+CUST00098,Jennifer Kim,Small Business,Central,UK,2022-08-13
+CUST00099,Linda Silva,Corporate,West,USA,2023-07-25
+CUST00100,Isha Martin,Small Business,Central,USA,2023-04-21
+CUST00101,Carlos Moore,Corporate,Central,UK,2024-02-13
+CUST00102,Joseph Ali,Consumer,West,UK,2023-07-16
+CUST00103,Linda Nguyen,Corporate,Central,UK,2024-02-09
+CUST00104,David Moore,Consumer,East,USA,2022-09-02
+CUST00105,William Ali,Consumer,South,USA,2022-12-10
+CUST00106,Rohan Jones,Corporate,North,UK,2023-01-28
+CUST00107,Sarah Moore,Consumer,South,Australia,2022-12-05
+CUST00108,Carlos Wang,Consumer,North,Australia,2023-02-03
+CUST00109,Charles Taylor,Consumer,East,USA,2024-02-23
+CUST00110,Fatima Ali,Small Business,West,India,2023-02-04
+CUST00111,Sarah Kim,Corporate,South,UK,2024-01-23
+CUST00112,Susan Jackson,Consumer,East,India,2022-10-07
+CUST00113,Richard Chen,Consumer,West,Germany,2024-03-28
+CUST00114,Sarah Smith,Small Business,Central,India,2023-09-30
+CUST00115,Robert Sharma,Consumer,West,USA,2022-01-28
+CUST00116,Richard Wilson,Consumer,East,USA,2022-09-24
+CUST00117,Richard Rodriguez,Corporate,West,USA,2024-06-19
+CUST00118,Jessica Smith,Corporate,North,Germany,2022-03-25
+CUST00119,Linda Sharma,Consumer,North,Canada,2022-12-25
+CUST00120,Michael Nguyen,Consumer,South,USA,2022-09-11
+CUST00121,Isha Brown,Consumer,South,UK,2023-04-30
+CUST00122,Wei Anderson,Consumer,Central,Germany,2022-09-20
+CUST00123,Patricia Wang,Corporate,East,USA,2024-01-06
+CUST00124,Sofia Martinez,Consumer,West,UK,2022-01-27
+CUST00125,Michael Williams,Consumer,South,USA,2024-01-03
+CUST00126,Elizabeth Singh,Corporate,North,Canada,2024-03-02
+CUST00127,Mei Johnson,Consumer,West,India,2023-08-03
+CUST00128,Thomas Sharma,Consumer,West,Australia,2022-03-12
+CUST00129,Susan Anderson,Corporate,West,Canada,2022-04-19
+CUST00130,Jennifer Chen,Consumer,East,India,2023-03-22
+CUST00131,Wei Jackson,Consumer,Central,USA,2023-07-06
+CUST00132,Linda Nguyen,Small Business,East,Australia,2024-05-22
+CUST00133,Wei Moore,Consumer,West,USA,2022-09-07
+CUST00134,Fatima Wilson,Consumer,South,UK,2023-05-22
+CUST00135,William Rodriguez,Small Business,East,India,2022-09-22
+CUST00136,Michael Williams,Consumer,West,UK,2023-06-14
+CUST00137,Linda Khan,Consumer,West,UK,2024-02-16
+CUST00138,Robert Martinez,Consumer,South,USA,2022-01-18
+CUST00139,Barbara Jackson,Consumer,East,UK,2023-08-19
+CUST00140,Sarah Wilson,Consumer,West,USA,2024-02-03
+CUST00141,Linda Brown,Corporate,East,USA,2022-09-15
+CUST00142,Wei Khan,Consumer,South,Canada,2023-07-03
+CUST00143,Priya Perez,Small Business,Central,India,2022-10-11
+CUST00144,Ahmed Miller,Consumer,East,USA,2022-04-13
+CUST00145,Rohan Lee,Consumer,North,Germany,2022-01-15
+CUST00146,Elizabeth Khan,Small Business,West,USA,2023-07-21
+CUST00147,Charles Martinez,Consumer,West,USA,2022-01-13
+CUST00148,David Singh,Consumer,North,UK,2022-02-22
+CUST00149,Charles Sharma,Corporate,South,USA,2022-03-17
+CUST00150,Elizabeth Williams,Small Business,North,India,2023-07-31
+CUST00151,Karen Thompson,Corporate,South,Canada,2023-03-03
+CUST00152,Joseph Silva,Consumer,Central,Germany,2023-01-25
+CUST00153,Charles Thompson,Consumer,North,Germany,2022-11-09
+CUST00154,Aarav Miller,Consumer,North,USA,2022-08-01
+CUST00155,Sarah Williams,Consumer,West,UK,2022-06-27
+CUST00156,Jessica Martinez,Consumer,East,Canada,2023-09-01
+CUST00157,Fatima Moore,Consumer,South,Germany,2023-12-21
+CUST00158,Mei Sharma,Consumer,South,UK,2024-03-17
+CUST00159,Linda Sharma,Consumer,East,Australia,2023-07-12
+CUST00160,Mary Garcia,Corporate,Central,Canada,2022-03-15
+CUST00161,Sofia Martinez,Consumer,West,India,2023-08-06
+CUST00162,Richard Rodriguez,Consumer,West,UK,2023-12-18
+CUST00163,Mary Ali,Consumer,East,India,2023-09-05
+CUST00164,Robert Davis,Small Business,Central,India,2022-01-27
+CUST00165,Wei Patel,Corporate,Central,USA,2022-01-22
+CUST00166,Jennifer Jackson,Consumer,West,Germany,2024-02-14
+CUST00167,Charles Thomas,Corporate,West,Germany,2022-07-05
+CUST00168,Barbara Thomas,Consumer,North,Australia,2023-04-27
+CUST00169,Susan Khan,Consumer,West,Australia,2022-12-04
+CUST00170,Mary Moore,Consumer,East,USA,2023-07-18
+CUST00171,Richard Singh,Consumer,North,India,2024-03-02
+CUST00172,Joseph Thomas,Consumer,Central,UK,2023-07-10
+CUST00173,Jessica Sharma,Consumer,North,USA,2024-02-14
+CUST00174,John Silva,Consumer,West,USA,2023-07-17
+CUST00175,Karen Kim,Consumer,South,USA,2023-10-08
+CUST00176,Sarah Thomas,Consumer,North,UK,2022-01-15
+CUST00177,Aarav Nguyen,Consumer,East,India,2022-05-01
+CUST00178,Susan Nguyen,Consumer,West,USA,2022-10-07
+CUST00179,John Taylor,Consumer,Central,India,2023-07-19
+CUST00180,John Singh,Consumer,West,USA,2024-06-19
+CUST00181,Thomas Rodriguez,Corporate,East,Canada,2024-03-17
+CUST00182,Charles Perez,Small Business,West,Australia,2024-05-07
+CUST00183,Sarah Jackson,Consumer,Central,Canada,2023-04-03
+CUST00184,Joseph Silva,Consumer,South,Germany,2023-01-22
+CUST00185,Charles Taylor,Consumer,West,USA,2022-09-02
+CUST00186,Jessica Khan,Small Business,West,UK,2024-02-02
+CUST00187,Mei Nguyen,Corporate,South,UK,2023-11-11
+CUST00188,John Martin,Small Business,East,Australia,2022-02-07
+CUST00189,Fatima Moore,Consumer,West,USA,2024-06-14
+CUST00190,Susan Singh,Corporate,South,USA,2022-05-28
+CUST00191,David Wilson,Corporate,West,India,2024-03-11
+CUST00192,William Singh,Corporate,Central,UK,2024-05-22
+CUST00193,Aarav Khan,Small Business,West,Australia,2022-11-21
+CUST00194,Karen Williams,Consumer,East,Germany,2022-02-06
+CUST00195,Robert Thomas,Small Business,North,UK,2024-02-04
+CUST00196,Elizabeth Ali,Consumer,East,Canada,2023-12-12
+CUST00197,Barbara Anderson,Consumer,South,India,2022-10-28
+CUST00198,Isha Kim,Consumer,South,USA,2023-08-03
+CUST00199,Richard Thompson,Corporate,West,Germany,2024-06-10
+CUST00200,Linda Moore,Corporate,West,USA,2022-05-27
+CUST00201,Carlos Kim,Consumer,East,India,2022-01-10
+CUST00202,Robert Moore,Small Business,Central,USA,2022-06-11
+CUST00203,Rohan Rodriguez,Consumer,East,USA,2023-03-11
+CUST00204,Fatima Jackson,Consumer,West,India,2023-01-29
+CUST00205,Elizabeth Khan,Consumer,West,USA,2023-08-12
+CUST00206,Fatima Patel,Corporate,North,Germany,2023-08-03
+CUST00207,Jessica Nguyen,Small Business,East,Canada,2024-02-03
+CUST00208,Karen Kim,Consumer,South,India,2022-08-24
+CUST00209,Wei Chen,Corporate,South,India,2023-11-26
+CUST00210,Aarav Johnson,Consumer,West,USA,2023-10-05
+CUST00211,Priya Jones,Consumer,East,USA,2023-01-09
+CUST00212,Jennifer Miller,Consumer,Central,Australia,2023-03-02
+CUST00213,Thomas Martin,Small Business,South,USA,2023-01-10
+CUST00214,Jessica Kim,Consumer,East,Australia,2024-04-24
+CUST00215,Robert Jones,Corporate,South,Australia,2023-04-25
+CUST00216,Isha Taylor,Small Business,Central,UK,2024-01-12
+CUST00217,Richard Smith,Consumer,North,UK,2024-03-20
+CUST00218,Priya Patel,Consumer,West,Australia,2023-11-20
+CUST00219,Patricia Patel,Consumer,North,India,2023-01-16
+CUST00220,William Silva,Corporate,North,India,2023-07-29
+CUST00221,Sofia Khan,Consumer,West,USA,2023-04-21
+CUST00222,Mary Martinez,Small Business,North,USA,2022-02-16
+CUST00223,John Taylor,Consumer,Central,UK,2023-07-05
+CUST00224,Priya Jones,Small Business,North,Australia,2024-01-31
+CUST00225,Susan Rodriguez,Consumer,East,USA,2023-09-23
+CUST00226,Linda Singh,Consumer,East,India,2023-04-01
+CUST00227,Barbara Johnson,Consumer,South,Germany,2023-10-23
+CUST00228,Ahmed Moore,Consumer,South,India,2024-05-18
+CUST00229,James Johnson,Corporate,South,Germany,2023-09-04
+CUST00230,Charles Miller,Consumer,Central,USA,2024-03-16
+CUST00231,Ahmed Singh,Consumer,South,Canada,2022-08-10
+CUST00232,James Rodriguez,Small Business,South,Germany,2023-09-03
+CUST00233,David Kim,Consumer,North,USA,2023-07-08
+CUST00234,Mei Kim,Consumer,East,USA,2023-01-02
+CUST00235,Mary Jones,Corporate,Central,USA,2022-09-29
+CUST00236,Jessica Moore,Corporate,Central,India,2022-03-07
+CUST00237,Thomas Davis,Small Business,North,Canada,2023-04-08
+CUST00238,Isha Martin,Consumer,North,USA,2024-06-06
+CUST00239,Fatima Taylor,Consumer,North,UK,2023-05-06
+CUST00240,Robert Ali,Consumer,Central,USA,2023-03-31
+CUST00241,David Thompson,Corporate,Central,Canada,2022-05-10
+CUST00242,Karen Martin,Consumer,Central,India,2023-01-26
+CUST00243,Mei Khan,Consumer,Central,Canada,2022-04-12
+CUST00244,Susan Moore,Small Business,West,USA,2022-08-09
+CUST00245,Richard Thomas,Corporate,East,UK,2023-04-10
+CUST00246,David Anderson,Small Business,West,USA,2023-11-13
+CUST00247,Robert Williams,Consumer,East,Australia,2024-05-01
+CUST00248,Mary Perez,Small Business,Central,USA,2023-07-24
+CUST00249,Susan Anderson,Small Business,West,Australia,2022-05-06
+CUST00250,Mary Martinez,Corporate,East,USA,2024-01-09
+CUST00251,Michael Jones,Corporate,South,Australia,2023-06-04
+CUST00252,Fatima Lee,Consumer,East,India,2022-12-25
+CUST00253,Susan Singh,Consumer,Central,India,2024-04-06
+CUST00254,Sarah Smith,Corporate,East,USA,2023-10-21
+CUST00255,Rohan Wang,Consumer,East,UK,2022-10-07
+CUST00256,Fatima Jones,Consumer,West,USA,2022-07-05
+CUST00257,Aarav Smith,Consumer,Central,USA,2024-01-29
+CUST00258,Joseph Wilson,Consumer,East,Canada,2023-03-06
+CUST00259,Charles Thompson,Consumer,North,USA,2024-03-06
+CUST00260,Karen Johnson,Corporate,East,UK,2024-02-12
+CUST00261,Jessica Thompson,Consumer,East,USA,2023-03-11
+CUST00262,Patricia Anderson,Consumer,East,India,2023-06-09
+CUST00263,Jessica Martin,Corporate,North,USA,2023-08-31
+CUST00264,Mary Smith,Consumer,South,Canada,2023-09-06
+CUST00265,David Martinez,Consumer,North,UK,2024-02-22
+CUST00266,Jennifer Jones,Consumer,South,India,2023-03-17
+CUST00267,Isha Kim,Consumer,West,Australia,2024-05-03
+CUST00268,Susan Smith,Consumer,North,Australia,2022-02-13
+CUST00269,Susan Perez,Consumer,West,USA,2023-08-13
+CUST00270,James Wilson,Consumer,Central,UK,2023-02-19
+CUST00271,Sofia Anderson,Consumer,North,USA,2023-12-08
+CUST00272,Richard Martin,Consumer,East,Canada,2023-08-27
+CUST00273,William Wang,Consumer,Central,India,2022-08-15
+CUST00274,Thomas Miller,Small Business,East,UK,2023-06-28
+CUST00275,Aarav Nguyen,Consumer,North,USA,2024-04-18
+CUST00276,Jennifer Thompson,Consumer,North,USA,2022-07-22
+CUST00277,Aarav Jackson,Consumer,Central,Canada,2024-03-02
+CUST00278,Isha Silva,Small Business,Central,USA,2023-04-05
+CUST00279,William Jones,Consumer,West,UK,2023-10-05
+CUST00280,Mei Rodriguez,Consumer,East,India,2022-11-07
+CUST00281,Joseph Moore,Consumer,East,Australia,2022-11-14
+CUST00282,Aarav Singh,Small Business,North,India,2022-03-20
+CUST00283,Richard Moore,Consumer,North,UK,2023-06-04
+CUST00284,Charles Sharma,Consumer,Central,UK,2024-04-09
+CUST00285,Mary Moore,Consumer,East,Germany,2022-06-04
+CUST00286,Thomas Sharma,Consumer,South,Canada,2022-03-28
+CUST00287,Thomas Martin,Corporate,East,UK,2023-03-26
+CUST00288,Richard Thomas,Corporate,Central,USA,2022-10-17
+CUST00289,Aarav Wilson,Consumer,North,India,2023-10-09
+CUST00290,Elizabeth Rodriguez,Corporate,Central,Australia,2023-01-31
+CUST00291,Robert Perez,Corporate,East,USA,2022-12-08
+CUST00292,Rohan Patel,Consumer,Central,Canada,2023-11-03
+CUST00293,Elizabeth Lee,Consumer,East,Australia,2022-03-28
+CUST00294,Rohan Nguyen,Small Business,Central,USA,2023-11-18
+CUST00295,Susan Martin,Consumer,East,USA,2023-11-18
+CUST00296,William Wang,Consumer,South,Germany,2022-08-08
+CUST00297,Robert Martinez,Corporate,North,India,2022-06-08
+CUST00298,Ahmed Chen,Small Business,North,India,2023-07-07
+CUST00299,Wei Thompson,Consumer,West,USA,2024-06-16
+CUST00300,Ahmed Khan,Corporate,South,Canada,2022-07-05
+CUST00301,Susan Anderson,Corporate,South,Germany,2022-02-14
+CUST00302,Elizabeth Wang,Corporate,West,USA,2023-09-18
+CUST00303,Elizabeth Kim,Corporate,South,UK,2022-09-02
+CUST00304,Joseph Moore,Corporate,West,India,2023-08-08
+CUST00305,Jennifer Nguyen,Consumer,Central,USA,2023-03-05
+CUST00306,Mary Sharma,Consumer,East,India,2022-09-14
+CUST00307,Rohan Singh,Consumer,North,USA,2022-04-16
+CUST00308,Jennifer Rodriguez,Consumer,Central,USA,2024-02-21
+CUST00309,Robert Silva,Consumer,West,Australia,2023-03-24
+CUST00310,Susan Johnson,Consumer,East,USA,2022-01-28
+CUST00311,Barbara Davis,Consumer,North,Australia,2022-03-25
+CUST00312,William Kim,Consumer,North,USA,2023-10-28
+CUST00313,Jessica Khan,Corporate,West,UK,2024-04-29
+CUST00314,Carlos Williams,Consumer,South,Australia,2022-01-06
+CUST00315,Priya Thompson,Consumer,North,Canada,2023-07-16
+CUST00316,Elizabeth Brown,Consumer,West,India,2022-09-01
+CUST00317,Joseph Williams,Consumer,West,India,2023-09-30
+CUST00318,Aarav Martin,Consumer,South,USA,2022-01-17
+CUST00319,Karen Anderson,Consumer,West,USA,2022-01-02
+CUST00320,Robert Martin,Small Business,North,Germany,2023-11-16
+CUST00321,Thomas Kim,Small Business,Central,USA,2023-07-12
+CUST00322,Jessica Johnson,Corporate,East,USA,2024-06-13
+CUST00323,Barbara Kim,Consumer,South,Canada,2022-01-17
+CUST00324,Patricia Wang,Consumer,East,USA,2023-10-06
+CUST00325,Sarah Wilson,Corporate,South,Australia,2022-12-27
+CUST00326,Joseph Khan,Consumer,South,Australia,2023-12-03
+CUST00327,Rohan Wang,Small Business,North,USA,2022-03-06
+CUST00328,Mei Miller,Small Business,East,Germany,2022-02-14
+CUST00329,Richard Nguyen,Consumer,East,USA,2023-06-12
+CUST00330,Michael Martinez,Consumer,North,Australia,2023-10-25
+CUST00331,David Brown,Corporate,West,Australia,2022-12-06
+CUST00332,Joseph Ali,Small Business,East,Germany,2024-02-01
+CUST00333,Rohan Jackson,Consumer,Central,USA,2023-05-24
+CUST00334,Priya Thomas,Consumer,Central,Germany,2022-03-26
+CUST00335,Sarah Martinez,Consumer,North,USA,2022-07-04
+CUST00336,Elizabeth Moore,Corporate,West,USA,2022-10-30
+CUST00337,Barbara Moore,Consumer,East,India,2023-03-31
+CUST00338,David Sharma,Small Business,North,USA,2023-03-22
+CUST00339,Richard Anderson,Consumer,South,Germany,2023-10-15
+CUST00340,Fatima Thompson,Corporate,West,USA,2022-05-27
+CUST00341,Linda Wang,Corporate,East,UK,2022-03-10
+CUST00342,Mary Thompson,Consumer,West,Germany,2023-08-04
+CUST00343,Joseph Wang,Consumer,South,India,2023-01-16
+CUST00344,William Sharma,Consumer,North,USA,2023-02-12
+CUST00345,Jessica Martin,Consumer,Central,USA,2022-07-10
+CUST00346,David Khan,Consumer,Central,USA,2024-03-04
+CUST00347,Michael Brown,Consumer,North,UK,2023-05-18
+CUST00348,Joseph Williams,Corporate,East,India,2024-01-01
+CUST00349,Robert Lee,Consumer,East,Australia,2023-12-28
+CUST00350,Rohan Silva,Corporate,South,Canada,2023-12-30
+CUST00351,Linda Brown,Small Business,South,USA,2023-06-05
+CUST00352,James Anderson,Consumer,East,UK,2023-05-21
+CUST00353,John Thompson,Small Business,North,USA,2023-07-19
+CUST00354,Priya Jackson,Consumer,West,Australia,2024-01-05
+CUST00355,John Wilson,Corporate,West,UK,2022-03-17
+CUST00356,Barbara Jones,Small Business,Central,India,2023-06-14
+CUST00357,Wei Jones,Consumer,North,Australia,2022-07-06
+CUST00358,John Martinez,Consumer,East,Germany,2023-06-15
+CUST00359,Barbara Martin,Small Business,North,USA,2022-08-19
+CUST00360,Sarah Rodriguez,Consumer,East,India,2023-10-13
+CUST00361,Thomas Sharma,Consumer,Central,USA,2022-04-06
+CUST00362,Karen Chen,Small Business,East,Australia,2023-11-06
+CUST00363,Mary Nguyen,Small Business,North,USA,2023-08-01
+CUST00364,Wei Perez,Consumer,South,Canada,2023-10-19
+CUST00365,Karen Sharma,Consumer,Central,USA,2023-03-03
+CUST00366,Jessica Davis,Corporate,West,USA,2022-11-06
+CUST00367,Rohan Johnson,Consumer,West,UK,2022-03-16
+CUST00368,William Thompson,Consumer,East,Canada,2022-07-28
+CUST00369,Barbara Taylor,Consumer,East,India,2024-05-31
+CUST00370,William Davis,Consumer,East,UK,2022-04-19
+CUST00371,Patricia Johnson,Consumer,West,Australia,2022-05-25
+CUST00372,Linda Singh,Small Business,East,Germany,2023-03-05
+CUST00373,William Miller,Corporate,West,Germany,2024-01-09
+CUST00374,Jessica Ali,Consumer,North,USA,2023-04-24
+CUST00375,Thomas Moore,Small Business,South,India,2023-02-07
+CUST00376,Mary Martinez,Consumer,West,USA,2022-02-19
+CUST00377,Fatima Brown,Consumer,East,Canada,2022-01-09
+CUST00378,Richard Anderson,Consumer,North,India,2024-02-22
+CUST00379,Barbara Lee,Consumer,West,India,2022-07-19
+CUST00380,Sarah Rodriguez,Corporate,Central,India,2024-02-22
+CUST00381,John Brown,Consumer,East,India,2022-05-02
+CUST00382,Wei Jones,Consumer,Central,UK,2023-01-10
+CUST00383,Mary Johnson,Consumer,East,Australia,2022-02-11
+CUST00384,Joseph Jones,Corporate,Central,USA,2023-06-16
+CUST00385,William Garcia,Consumer,Central,Canada,2023-09-20
+CUST00386,Charles Wilson,Consumer,Central,India,2022-11-03
+CUST00387,Charles Martinez,Consumer,North,UK,2023-12-27
+CUST00388,Patricia Thomas,Consumer,North,India,2023-11-21
+CUST00389,Aarav Kim,Small Business,Central,India,2022-09-29
+CUST00390,Mary Perez,Consumer,Central,India,2024-01-09
+CUST00391,Wei Nguyen,Consumer,South,USA,2023-09-27
+CUST00392,Patricia Miller,Consumer,East,UK,2023-12-19
+CUST00393,Rohan Miller,Consumer,Central,Germany,2023-02-27
+CUST00394,Fatima Chen,Corporate,South,India,2024-06-12
+CUST00395,William Patel,Consumer,West,USA,2023-07-29
+CUST00396,Joseph Silva,Consumer,Central,UK,2022-06-27
+CUST00397,Fatima Chen,Corporate,East,India,2024-03-01
+CUST00398,Linda Rodriguez,Consumer,South,Germany,2022-07-16
+CUST00399,Wei Martinez,Corporate,West,USA,2022-11-01
+CUST00400,Sarah Silva,Small Business,East,USA,2022-12-24
+CUST00401,Isha Lee,Consumer,West,Australia,2023-08-11
+CUST00402,Mei Jones,Consumer,East,Germany,2024-03-02
+CUST00403,Barbara Silva,Consumer,East,Canada,2022-03-22
+CUST00404,Michael Nguyen,Consumer,Central,India,2022-08-08
+CUST00405,Patricia Thompson,Corporate,South,USA,2022-05-21
+CUST00406,Carlos Martin,Consumer,South,USA,2023-11-17
+CUST00407,William Khan,Consumer,South,USA,2023-02-28
+CUST00408,Sofia Garcia,Consumer,West,UK,2023-07-18
+CUST00409,Wei Martinez,Consumer,North,Germany,2022-07-24
+CUST00410,Aarav Perez,Consumer,North,Germany,2022-04-02
+CUST00411,Susan Ali,Corporate,North,Germany,2022-06-29
+CUST00412,Mei Jackson,Consumer,East,Australia,2023-02-11
+CUST00413,Elizabeth Perez,Corporate,East,USA,2022-01-10
+CUST00414,Sarah Martin,Consumer,South,Australia,2023-10-19
+CUST00415,David Miller,Corporate,East,USA,2023-04-25
+CUST00416,Aarav Rodriguez,Corporate,North,Canada,2023-04-15
+CUST00417,Elizabeth Perez,Corporate,South,USA,2024-03-20
+CUST00418,Aarav Ali,Consumer,West,India,2024-05-26
+CUST00419,Richard Patel,Consumer,South,UK,2022-03-30
+CUST00420,James Rodriguez,Consumer,West,Canada,2022-09-12
+CUST00421,Elizabeth Perez,Corporate,North,USA,2022-12-04
+CUST00422,Rohan Davis,Consumer,North,UK,2023-01-04
+CUST00423,Richard Patel,Consumer,East,India,2022-06-13
+CUST00424,Sofia Martinez,Consumer,South,USA,2023-10-17
+CUST00425,Jessica Jones,Consumer,Central,UK,2022-05-17
+CUST00426,Sarah Silva,Consumer,Central,Australia,2023-12-20
+CUST00427,Michael Wang,Consumer,Central,Australia,2024-04-25
+CUST00428,Thomas Moore,Consumer,East,USA,2022-03-25
+CUST00429,Patricia Johnson,Corporate,Central,USA,2023-08-01
+CUST00430,John Garcia,Consumer,Central,UK,2023-07-04
+CUST00431,Michael Khan,Consumer,North,Australia,2023-11-28
+CUST00432,Mei Johnson,Consumer,Central,UK,2023-04-02
+CUST00433,Mary Lee,Consumer,East,Canada,2023-08-01
+CUST00434,David Nguyen,Consumer,South,India,2023-02-10
+CUST00435,Susan Anderson,Corporate,Central,Germany,2022-02-16
+CUST00436,Sofia Jackson,Consumer,West,USA,2022-03-12
+CUST00437,Wei Sharma,Small Business,West,UK,2022-05-19
+CUST00438,Joseph Singh,Small Business,West,UK,2023-01-27
+CUST00439,Isha Singh,Consumer,East,USA,2023-12-01
+CUST00440,Richard Martin,Consumer,South,Australia,2023-07-05
+CUST00441,James Martinez,Consumer,Central,UK,2024-02-14
+CUST00442,Ahmed Davis,Consumer,East,USA,2023-01-24
+CUST00443,Sofia Ali,Corporate,North,USA,2022-07-13
+CUST00444,Susan Thompson,Corporate,North,USA,2023-11-08
+CUST00445,Patricia Thompson,Consumer,Central,India,2022-03-10
+CUST00446,Mary Davis,Corporate,West,UK,2024-06-12
+CUST00447,Michael Wang,Small Business,North,USA,2023-07-07
+CUST00448,Linda Nguyen,Small Business,Central,USA,2022-10-24
+CUST00449,Wei Patel,Corporate,South,USA,2023-09-05
+CUST00450,Isha Martin,Consumer,East,USA,2022-05-27
+CUST00451,Charles Ali,Corporate,South,India,2023-07-25
+CUST00452,Sarah Jackson,Consumer,East,Germany,2023-03-14
+CUST00453,Richard Kim,Consumer,West,UK,2023-11-19
+CUST00454,Richard Garcia,Corporate,West,USA,2022-11-04
+CUST00455,Elizabeth Singh,Corporate,West,Germany,2022-08-19
+CUST00456,Susan Thomas,Consumer,South,UK,2023-07-30
+CUST00457,Michael Wilson,Corporate,West,Australia,2022-09-19
+CUST00458,Sarah Chen,Corporate,North,USA,2022-04-05
+CUST00459,Karen Thompson,Consumer,North,USA,2023-11-21
+CUST00460,Charles Chen,Corporate,South,UK,2024-02-19
+CUST00461,Sofia Wilson,Consumer,North,USA,2024-06-09
+CUST00462,Priya Brown,Corporate,West,Germany,2022-07-14
+CUST00463,Karen Khan,Consumer,South,India,2023-12-14
+CUST00464,Elizabeth Taylor,Consumer,East,USA,2024-03-05
+CUST00465,Thomas Ali,Consumer,North,Australia,2023-01-04
+CUST00466,Jessica Wang,Corporate,South,UK,2024-01-10
+CUST00467,Mary Perez,Small Business,South,USA,2023-02-28
+CUST00468,Sofia Perez,Consumer,West,USA,2023-07-21
+CUST00469,William Davis,Consumer,South,UK,2022-07-20
+CUST00470,Isha Wilson,Consumer,West,Germany,2023-11-02
+CUST00471,Priya Jackson,Consumer,East,USA,2023-10-20
+CUST00472,Sarah Jackson,Consumer,Central,Germany,2024-01-08
+CUST00473,Thomas Johnson,Corporate,North,Germany,2022-03-02
+CUST00474,Mary Wang,Consumer,South,Australia,2023-11-16
+CUST00475,Robert Khan,Consumer,South,India,2022-08-25
+CUST00476,Mary Thompson,Corporate,Central,Germany,2023-01-18
+CUST00477,Jessica Smith,Consumer,Central,UK,2023-11-07
+CUST00478,Thomas Chen,Consumer,East,USA,2022-01-18
+CUST00479,Rohan Patel,Consumer,South,USA,2024-04-12
+CUST00480,Thomas Jones,Consumer,Central,India,2022-04-09
+CUST00481,Barbara Rodriguez,Corporate,North,UK,2024-04-14
+CUST00482,Joseph Perez,Consumer,South,USA,2023-02-20
+CUST00483,Fatima Williams,Corporate,North,USA,2024-04-27
+CUST00484,Richard Lee,Consumer,North,Canada,2023-01-24
+CUST00485,Jessica Singh,Consumer,East,India,2022-03-26
+CUST00486,Patricia Ali,Consumer,North,USA,2024-05-28
+CUST00487,Rohan Ali,Consumer,East,USA,2024-06-07
+CUST00488,Isha Silva,Consumer,Central,India,2022-03-18
+CUST00489,Jennifer Silva,Small Business,North,Germany,2022-02-03
+CUST00490,John Wang,Corporate,West,Germany,2023-08-25
+CUST00491,Jennifer Perez,Consumer,West,India,2022-11-03
+CUST00492,William Taylor,Corporate,South,Canada,2023-07-08
+CUST00493,Priya Williams,Consumer,East,USA,2023-12-07
+CUST00494,Linda Nguyen,Consumer,Central,Canada,2023-03-24
+CUST00495,Richard Wang,Consumer,East,Canada,2023-09-02
+CUST00496,Jessica Davis,Consumer,West,UK,2023-04-07
+CUST00497,Charles Patel,Consumer,Central,USA,2023-11-28
+CUST00498,Rohan Williams,Consumer,South,UK,2022-09-10
+CUST00499,Aarav Jones,Corporate,East,UK,2024-03-13
+CUST00500,James Martinez,Consumer,East,USA,2022-04-04
+CUST00501,Jennifer Thomas,Consumer,Central,India,2022-03-31
+CUST00502,James Williams,Consumer,North,India,2022-04-16
+CUST00503,William Singh,Consumer,East,UK,2024-03-14
+CUST00504,Robert Chen,Small Business,South,India,2024-03-08
+CUST00505,Isha Taylor,Consumer,East,USA,2022-06-23
+CUST00506,John Williams,Consumer,East,UK,2023-05-20
+CUST00507,Mei Williams,Consumer,South,Canada,2023-05-11
+CUST00508,Karen Thompson,Consumer,North,USA,2023-05-23
+CUST00509,Richard Wilson,Corporate,West,Australia,2022-01-07
+CUST00510,Joseph Wilson,Consumer,Central,USA,2022-12-04
+CUST00511,Karen Khan,Consumer,East,USA,2022-11-25
+CUST00512,William Martinez,Corporate,West,Germany,2023-02-12
+CUST00513,Linda Wilson,Consumer,West,UK,2024-03-11
+CUST00514,Michael Perez,Small Business,South,India,2023-08-01
+CUST00515,James Chen,Consumer,South,UK,2023-07-18
+CUST00516,Ahmed Khan,Consumer,West,India,2022-10-26
+CUST00517,Aarav Martinez,Consumer,South,Canada,2022-05-23
+CUST00518,Richard Williams,Consumer,Central,UK,2024-03-19
+CUST00519,Sarah Martin,Small Business,West,India,2023-02-15
+CUST00520,Barbara Khan,Small Business,Central,India,2024-03-20
+CUST00521,Patricia Wang,Consumer,East,USA,2022-03-29
+CUST00522,Mary Perez,Small Business,West,Germany,2023-09-20
+CUST00523,Mei Thomas,Consumer,North,USA,2022-12-06
+CUST00524,Priya Martin,Consumer,Central,USA,2023-06-07
+CUST00525,Richard Moore,Corporate,Central,India,2023-01-19
+CUST00526,Barbara Smith,Consumer,East,UK,2022-06-04
+CUST00527,Patricia Nguyen,Small Business,South,USA,2022-03-29
+CUST00528,Joseph Kim,Consumer,West,USA,2022-12-18
+CUST00529,Joseph Chen,Corporate,East,USA,2022-04-10
+CUST00530,Mei Khan,Consumer,East,India,2022-02-15
+CUST00531,Mei Garcia,Small Business,South,India,2023-11-25
+CUST00532,Jennifer Wilson,Consumer,West,USA,2023-07-20
+CUST00533,Aarav Garcia,Consumer,West,UK,2023-02-19
+CUST00534,Karen Ali,Consumer,Central,UK,2024-01-26
+CUST00535,Rohan Miller,Consumer,North,India,2022-01-05
+CUST00536,Fatima Lee,Consumer,East,USA,2024-03-29
+CUST00537,David Patel,Small Business,Central,Germany,2022-04-27
+CUST00538,Karen Taylor,Corporate,Central,USA,2022-11-17
+CUST00539,Fatima Moore,Corporate,East,Germany,2022-12-27
+CUST00540,Robert Patel,Consumer,North,USA,2023-08-28
+CUST00541,Jennifer Anderson,Corporate,Central,UK,2022-04-30
+CUST00542,John Perez,Consumer,South,UK,2023-09-03
+CUST00543,Rohan Silva,Corporate,South,India,2023-07-05
+CUST00544,Elizabeth Jones,Consumer,West,India,2023-05-17
+CUST00545,Barbara Smith,Consumer,South,Australia,2024-06-05
+CUST00546,Thomas Sharma,Consumer,West,UK,2023-07-30
+CUST00547,Joseph Jackson,Consumer,Central,USA,2024-05-10
+CUST00548,Linda Martinez,Consumer,South,India,2024-02-19
+CUST00549,Wei Moore,Consumer,West,India,2022-06-22
+CUST00550,Charles Brown,Consumer,Central,Australia,2022-04-26
+CUST00551,Sarah Nguyen,Corporate,West,India,2023-01-11
+CUST00552,Patricia Chen,Corporate,South,USA,2023-03-12
+CUST00553,Joseph Rodriguez,Consumer,North,UK,2022-02-03
+CUST00554,Wei Kim,Consumer,Central,India,2022-05-01
+CUST00555,Rohan Thompson,Corporate,South,India,2024-05-31
+CUST00556,Michael Nguyen,Consumer,North,India,2024-03-14
+CUST00557,David Thompson,Consumer,East,Germany,2023-06-30
+CUST00558,Elizabeth Perez,Consumer,Central,Germany,2022-10-27
+CUST00559,Ahmed Brown,Consumer,West,Germany,2023-11-27
+CUST00560,Fatima Sharma,Consumer,South,USA,2022-10-11
+CUST00561,William Nguyen,Consumer,West,UK,2023-12-30
+CUST00562,Aarav Rodriguez,Corporate,West,UK,2023-08-15
+CUST00563,Mei Ali,Corporate,West,India,2023-10-11
+CUST00564,Rohan Silva,Small Business,West,Germany,2022-10-12
+CUST00565,Charles Smith,Small Business,North,Canada,2022-12-02
+CUST00566,Aarav Patel,Corporate,North,Canada,2023-04-15
+CUST00567,Michael Thomas,Corporate,West,USA,2023-02-12
+CUST00568,Elizabeth Wilson,Consumer,South,India,2024-04-28
+CUST00569,Mei Wilson,Small Business,North,USA,2023-05-12
+CUST00570,Mei Nguyen,Consumer,North,Germany,2023-10-04
+CUST00571,Joseph Moore,Consumer,West,USA,2022-06-11
+CUST00572,Sofia Jones,Small Business,East,USA,2023-12-07
+CUST00573,David Williams,Corporate,East,USA,2024-06-16
+CUST00574,Carlos Sharma,Consumer,West,India,2023-11-12
+CUST00575,Rohan Wang,Consumer,North,Canada,2024-01-14
+CUST00576,Michael Jackson,Consumer,Central,USA,2022-01-02
+CUST00577,Joseph Smith,Consumer,East,Australia,2023-11-28
+CUST00578,Susan Khan,Consumer,North,USA,2024-05-30
+CUST00579,Priya Kim,Consumer,East,UK,2022-04-02
+CUST00580,John Taylor,Corporate,South,India,2022-11-03
+CUST00581,John Williams,Consumer,North,India,2023-11-25
+CUST00582,Joseph Anderson,Corporate,South,Germany,2022-06-18
+CUST00583,Isha Moore,Small Business,North,Australia,2023-09-23
+CUST00584,Wei Brown,Consumer,West,UK,2022-05-24
+CUST00585,William Kim,Consumer,East,India,2023-03-16
+CUST00586,Sarah Thompson,Corporate,Central,USA,2022-09-12
+CUST00587,James Singh,Corporate,East,USA,2023-12-09
+CUST00588,Thomas Miller,Corporate,East,India,2023-09-14
+CUST00589,Carlos Kim,Small Business,West,UK,2024-03-13
+CUST00590,Jessica Sharma,Consumer,Central,Australia,2022-09-04
+CUST00591,Barbara Silva,Consumer,West,Australia,2022-01-13
+CUST00592,Susan Anderson,Consumer,South,Canada,2023-08-06
+CUST00593,Robert Smith,Consumer,North,USA,2024-02-28
+CUST00594,Sofia Johnson,Small Business,West,India,2022-02-10
+CUST00595,Rohan Martin,Corporate,West,Canada,2023-10-06
+CUST00596,Aarav Lee,Consumer,South,USA,2022-03-26
+CUST00597,Robert Martin,Small Business,South,India,2022-11-14
+CUST00598,Charles Sharma,Corporate,North,USA,2023-02-05
+CUST00599,Priya Singh,Consumer,South,USA,2023-03-24
+CUST00600,Patricia Moore,Corporate,North,USA,2023-03-21
+CUST00601,Isha Chen,Consumer,North,Canada,2024-01-30
+CUST00602,James Garcia,Consumer,East,India,2023-12-20
+CUST00603,Ahmed Chen,Consumer,East,USA,2024-03-12
+CUST00604,Fatima Rodriguez,Corporate,North,Canada,2024-03-10
+CUST00605,William Kim,Consumer,Central,USA,2022-01-31
+CUST00606,Charles Sharma,Consumer,West,India,2023-12-31
+CUST00607,Jessica Singh,Consumer,East,USA,2022-02-26
+CUST00608,Patricia Ali,Consumer,North,USA,2024-03-02
+CUST00609,James Johnson,Small Business,North,USA,2023-06-06
+CUST00610,Barbara Taylor,Small Business,South,Germany,2023-04-29
+CUST00611,Mary Lee,Corporate,West,USA,2024-05-28
+CUST00612,Susan Silva,Corporate,East,Australia,2022-09-12
+CUST00613,Barbara Brown,Consumer,North,USA,2023-08-09
+CUST00614,Thomas Johnson,Small Business,North,Australia,2024-04-03
+CUST00615,Elizabeth Wang,Corporate,East,USA,2024-06-05
+CUST00616,James Anderson,Consumer,Central,Canada,2023-04-13
+CUST00617,Karen Davis,Consumer,Central,Germany,2024-01-28
+CUST00618,Wei Miller,Corporate,Central,Canada,2024-03-02
+CUST00619,John Smith,Small Business,North,USA,2022-09-09
+CUST00620,Aarav Nguyen,Corporate,North,Germany,2022-12-21
+CUST00621,Wei Patel,Consumer,East,USA,2022-01-02
+CUST00622,Linda Thomas,Consumer,North,Germany,2023-06-27
+CUST00623,Rohan Rodriguez,Consumer,South,Australia,2022-05-26
+CUST00624,Susan Khan,Small Business,West,Germany,2023-06-17
+CUST00625,Charles Brown,Consumer,West,USA,2022-03-28
+CUST00626,Mary Thomas,Corporate,South,USA,2023-08-05
+CUST00627,Fatima Wilson,Small Business,West,Canada,2022-09-25
+CUST00628,William Wilson,Consumer,South,USA,2024-01-24
+CUST00629,John Wang,Corporate,North,USA,2022-07-27
+CUST00630,Joseph Moore,Consumer,North,India,2022-06-18
+CUST00631,Michael Moore,Consumer,East,Australia,2024-02-28
+CUST00632,Jennifer Kim,Corporate,Central,USA,2022-04-03
+CUST00633,Fatima Wilson,Consumer,South,Germany,2024-05-05
+CUST00634,Thomas Johnson,Corporate,East,Australia,2023-02-10
+CUST00635,James Taylor,Small Business,Central,Canada,2022-06-28
+CUST00636,Patricia Moore,Consumer,South,USA,2022-09-13
+CUST00637,Ahmed Wang,Small Business,South,USA,2022-03-05
+CUST00638,Barbara Patel,Corporate,North,India,2023-02-15
+CUST00639,Sofia Nguyen,Consumer,North,USA,2022-09-23
+CUST00640,Joseph Kim,Consumer,East,USA,2023-10-24
+CUST00641,Mary Garcia,Small Business,West,Australia,2023-04-18
+CUST00642,Jessica Smith,Consumer,West,USA,2023-02-09
+CUST00643,Sofia Garcia,Consumer,West,Australia,2022-08-08
+CUST00644,Karen Thompson,Corporate,East,UK,2022-02-05
+CUST00645,Jessica Johnson,Consumer,West,USA,2023-07-18
+CUST00646,Aarav Ali,Corporate,South,India,2022-07-24
+CUST00647,Sarah Kim,Consumer,West,Canada,2024-04-01
+CUST00648,Jessica Lee,Corporate,East,Germany,2023-01-03
+CUST00649,William Taylor,Consumer,North,USA,2023-05-30
+CUST00650,James Ali,Corporate,East,USA,2022-08-13
+CUST00651,Thomas Anderson,Corporate,South,Germany,2023-04-29
+CUST00652,Linda Patel,Consumer,Central,Australia,2022-04-13
+CUST00653,Mary Wang,Small Business,South,India,2024-01-25
+CUST00654,Richard Anderson,Small Business,South,USA,2024-03-27
+CUST00655,William Kim,Corporate,East,Germany,2023-08-30
+CUST00656,Rohan Khan,Consumer,Central,India,2022-01-29
+CUST00657,Michael Nguyen,Small Business,West,India,2023-07-31
+CUST00658,Jessica Johnson,Consumer,South,India,2022-06-29
+CUST00659,Thomas Jackson,Consumer,Central,USA,2022-01-21
+CUST00660,William Khan,Consumer,East,USA,2022-05-14
+CUST00661,Charles Khan,Small Business,North,Australia,2022-06-01
+CUST00662,Barbara Williams,Consumer,West,India,2024-05-31
+CUST00663,Elizabeth Wilson,Consumer,South,Canada,2022-12-11
+CUST00664,Mei Sharma,Small Business,East,USA,2023-03-24
+CUST00665,Rohan Ali,Small Business,East,USA,2023-07-30
+CUST00666,Ahmed Garcia,Consumer,East,USA,2023-08-27
+CUST00667,James Khan,Small Business,West,Australia,2024-01-17
+CUST00668,Charles Johnson,Consumer,East,Germany,2024-02-29
+CUST00669,Linda Sharma,Consumer,West,USA,2023-09-19
+CUST00670,Robert Davis,Consumer,East,USA,2024-02-03
+CUST00671,Ahmed Khan,Corporate,East,UK,2022-04-01
+CUST00672,Michael Davis,Corporate,East,USA,2022-09-29
+CUST00673,Priya Smith,Consumer,West,Canada,2022-04-21
+CUST00674,Carlos Thomas,Consumer,West,UK,2022-06-20
+CUST00675,Patricia Nguyen,Consumer,Central,India,2023-01-20
+CUST00676,Linda Garcia,Consumer,North,USA,2023-12-05
+CUST00677,David Brown,Consumer,South,Australia,2022-11-23
+CUST00678,Priya Williams,Consumer,North,USA,2022-06-14
+CUST00679,Carlos Jackson,Corporate,West,Germany,2023-09-21
+CUST00680,Karen Ali,Consumer,North,USA,2022-06-18
+CUST00681,Michael Thomas,Corporate,Central,USA,2022-07-30
+CUST00682,Elizabeth Davis,Consumer,West,India,2022-10-16
+CUST00683,Jessica Jones,Consumer,North,UK,2024-05-10
+CUST00684,Ahmed Patel,Corporate,West,USA,2022-10-29
+CUST00685,Michael Garcia,Corporate,North,UK,2022-01-27
+CUST00686,Elizabeth Kim,Consumer,West,Australia,2022-04-29
+CUST00687,Robert Sharma,Consumer,South,UK,2022-09-29
+CUST00688,Barbara Garcia,Consumer,East,UK,2023-01-26
+CUST00689,Linda Nguyen,Consumer,North,USA,2022-09-27
+CUST00690,Isha Brown,Consumer,East,Australia,2023-12-15
+CUST00691,Wei Perez,Consumer,North,Australia,2023-02-28
+CUST00692,Thomas Thomas,Small Business,West,India,2024-04-18
+CUST00693,Jessica Martinez,Consumer,North,India,2022-08-30
+CUST00694,Mei Perez,Corporate,Central,USA,2023-06-14
+CUST00695,Joseph Garcia,Small Business,South,Germany,2024-02-15
+CUST00696,Michael Jones,Consumer,North,Germany,2024-04-07
+CUST00697,Michael Nguyen,Corporate,Central,USA,2023-03-22
+CUST00698,Sofia Kim,Consumer,West,India,2024-01-15
+CUST00699,William Singh,Consumer,West,Germany,2023-07-20
+CUST00700,Mei Khan,Corporate,Central,Canada,2022-01-13
+CUST00701,Susan Jones,Consumer,Central,India,2022-04-26
+CUST00702,Sofia Brown,Consumer,North,Canada,2022-04-13
+CUST00703,Sarah Ali,Consumer,West,USA,2024-06-07
+CUST00704,Jessica Perez,Corporate,North,USA,2023-11-02
+CUST00705,John Thompson,Corporate,West,USA,2023-02-17
+CUST00706,William Khan,Consumer,West,Germany,2024-06-19
+CUST00707,James Wilson,Corporate,East,USA,2023-01-17
+CUST00708,Jessica Singh,Corporate,North,Germany,2024-05-13
+CUST00709,John Martinez,Small Business,West,Canada,2022-08-22
+CUST00710,David Chen,Consumer,North,USA,2022-11-25
+CUST00711,Sofia Nguyen,Consumer,West,Canada,2022-08-05
+CUST00712,Barbara Nguyen,Consumer,South,USA,2024-06-07
+CUST00713,Thomas Taylor,Consumer,Central,Australia,2023-12-28
+CUST00714,Jennifer Miller,Small Business,South,Australia,2022-01-30
+CUST00715,Mary Moore,Consumer,East,Canada,2022-09-13
+CUST00716,Barbara Nguyen,Consumer,West,India,2022-10-08
+CUST00717,Isha Smith,Consumer,West,India,2022-05-07
+CUST00718,Fatima Jackson,Consumer,East,USA,2022-07-01
+CUST00719,Carlos Rodriguez,Corporate,North,USA,2024-05-07
+CUST00720,Mary Garcia,Small Business,South,Australia,2023-01-31
+CUST00721,Linda Patel,Consumer,West,India,2023-10-25
+CUST00722,Wei Wang,Corporate,West,Germany,2024-06-04
+CUST00723,Jennifer Thompson,Corporate,South,USA,2023-10-25
+CUST00724,Elizabeth Khan,Small Business,East,UK,2024-04-04
+CUST00725,Fatima Anderson,Consumer,South,UK,2023-01-21
+CUST00726,Thomas Nguyen,Corporate,Central,USA,2023-11-25
+CUST00727,Isha Nguyen,Corporate,Central,India,2023-06-08
+CUST00728,Elizabeth Martinez,Corporate,West,USA,2023-09-16
+CUST00729,Aarav Wilson,Small Business,East,India,2022-10-11
+CUST00730,Elizabeth Miller,Consumer,South,Australia,2023-10-30
+CUST00731,Fatima Kim,Corporate,West,India,2024-04-04
+CUST00732,John Chen,Consumer,West,Germany,2023-11-29
+CUST00733,Sofia Thomas,Consumer,North,India,2022-09-23
+CUST00734,Ahmed Miller,Consumer,South,India,2023-08-09
+CUST00735,Mei Jackson,Small Business,East,India,2023-10-16
+CUST00736,Jennifer Nguyen,Corporate,Central,USA,2024-05-15
+CUST00737,Jessica Jones,Corporate,Central,Canada,2022-04-10
+CUST00738,Isha Ali,Consumer,North,USA,2022-07-07
+CUST00739,Priya Singh,Consumer,East,UK,2022-08-17
+CUST00740,Elizabeth Moore,Small Business,West,USA,2023-08-23
+CUST00741,Charles Perez,Small Business,North,UK,2023-10-12
+CUST00742,Thomas Brown,Small Business,West,India,2022-07-19
+CUST00743,Mary Singh,Small Business,South,Germany,2023-02-28
+CUST00744,Susan Perez,Small Business,West,USA,2022-12-17
+CUST00745,Rohan Garcia,Corporate,West,USA,2024-06-02
+CUST00746,William Sharma,Consumer,West,USA,2022-07-01
+CUST00747,Wei Garcia,Consumer,South,UK,2024-02-19
+CUST00748,Wei Williams,Consumer,West,India,2024-02-21
+CUST00749,Susan Jackson,Consumer,North,India,2023-02-18
+CUST00750,Barbara Smith,Small Business,Central,USA,2024-01-19
+CUST00751,James Sharma,Corporate,South,India,2023-11-24
+CUST00752,Elizabeth Jones,Consumer,Central,India,2022-12-19
+CUST00753,Robert Nguyen,Consumer,East,UK,2022-06-21
+CUST00754,Karen Martin,Consumer,South,USA,2023-06-17
+CUST00755,Barbara Wang,Consumer,West,USA,2023-05-17
+CUST00756,Priya Jones,Consumer,North,India,2022-08-18
+CUST00757,Patricia Anderson,Corporate,North,UK,2022-06-23
+CUST00758,David Wang,Consumer,North,India,2023-10-18
+CUST00759,Isha Brown,Corporate,North,USA,2022-02-19
+CUST00760,Susan Moore,Consumer,Central,USA,2022-04-29
+CUST00761,John Miller,Corporate,North,USA,2023-12-20
+CUST00762,Patricia Patel,Consumer,Central,India,2023-11-09
+CUST00763,Susan Nguyen,Small Business,Central,Canada,2022-05-21
+CUST00764,Elizabeth Brown,Corporate,West,USA,2022-05-01
+CUST00765,Wei Rodriguez,Corporate,South,UK,2022-07-24
+CUST00766,Elizabeth Garcia,Consumer,West,Germany,2023-02-24
+CUST00767,Sofia Jackson,Consumer,North,USA,2023-12-06
+CUST00768,Sofia Brown,Corporate,West,USA,2022-04-02
+CUST00769,Wei Martin,Consumer,North,Germany,2022-04-03
+CUST00770,Linda Moore,Small Business,East,USA,2023-10-22
+CUST00771,Patricia Nguyen,Consumer,North,Australia,2022-02-21
+CUST00772,Mei Patel,Consumer,North,USA,2023-01-04
+CUST00773,Carlos Johnson,Consumer,South,India,2024-02-16
+CUST00774,William Anderson,Small Business,Central,USA,2022-06-24
+CUST00775,Robert Anderson,Corporate,South,USA,2024-01-21
+CUST00776,Joseph Rodriguez,Corporate,West,Canada,2023-02-14
+CUST00777,Carlos Kim,Consumer,South,India,2023-10-27
+CUST00778,Fatima Garcia,Consumer,Central,UK,2022-03-02
+CUST00779,Isha Moore,Consumer,West,Canada,2023-08-06
+CUST00780,James Singh,Corporate,South,UK,2023-09-19
+CUST00781,Patricia Ali,Consumer,North,USA,2023-05-15
+CUST00782,William Smith,Corporate,Central,Canada,2023-11-02
+CUST00783,Priya Perez,Consumer,East,India,2023-08-14
+CUST00784,Rohan Thompson,Consumer,South,UK,2023-12-06
+CUST00785,Isha Sharma,Consumer,Central,Australia,2023-11-11
+CUST00786,Mary Smith,Corporate,South,India,2023-09-20
+CUST00787,Fatima Jackson,Small Business,North,Canada,2023-04-26
+CUST00788,Linda Wilson,Small Business,North,India,2022-11-25
+CUST00789,Aarav Taylor,Consumer,South,USA,2023-07-18
+CUST00790,Mei Perez,Consumer,West,UK,2023-03-31
+CUST00791,Jessica Chen,Corporate,North,UK,2022-05-02
+CUST00792,Sarah Lee,Consumer,North,Canada,2022-02-06
+CUST00793,Aarav Martinez,Small Business,Central,USA,2023-09-26
+CUST00794,Joseph Wilson,Consumer,North,Australia,2023-11-19
+CUST00795,Joseph Wilson,Consumer,Central,India,2024-05-14
+CUST00796,Isha Anderson,Corporate,North,USA,2024-01-04
+CUST00797,Linda Smith,Consumer,East,India,2023-11-06
+CUST00798,Rohan Brown,Consumer,South,UK,2023-01-18
+CUST00799,Rohan Chen,Corporate,North,USA,2024-04-21
+CUST00800,Michael Brown,Small Business,West,USA,2022-07-20
+CUST00801,Mei Miller,Corporate,North,Canada,2024-04-24
+CUST00802,Sofia Sharma,Corporate,Central,USA,2022-02-17
+CUST00803,Joseph Patel,Consumer,Central,USA,2023-04-07
+CUST00804,James Martin,Corporate,Central,Germany,2023-05-26
+CUST00805,Charles Jackson,Small Business,South,India,2024-05-08
+CUST00806,Priya Nguyen,Consumer,West,India,2022-06-27
+CUST00807,Carlos Wilson,Consumer,West,UK,2023-09-13
+CUST00808,Sofia Khan,Corporate,East,UK,2023-09-16
+CUST00809,Elizabeth Moore,Corporate,South,UK,2022-12-18
+CUST00810,Carlos Chen,Consumer,Central,Australia,2023-12-18
+CUST00811,Priya Silva,Consumer,South,USA,2023-12-30
+CUST00812,Rohan Martinez,Corporate,South,Germany,2023-10-02
+CUST00813,Jennifer Martin,Consumer,East,Canada,2023-10-28
+CUST00814,Barbara Lee,Consumer,Central,Germany,2024-02-19
+CUST00815,Susan Patel,Corporate,Central,USA,2023-12-29
+CUST00816,Susan Kim,Consumer,North,USA,2024-05-17
+CUST00817,Mary Patel,Consumer,East,Canada,2022-05-29
+CUST00818,Elizabeth Patel,Consumer,North,India,2022-06-14
+CUST00819,Michael Wang,Consumer,East,Australia,2022-10-30
+CUST00820,Karen Singh,Corporate,Central,Australia,2022-04-15
+CUST00821,Aarav Lee,Consumer,Central,Canada,2024-01-31
+CUST00822,Rohan Martinez,Corporate,North,Germany,2024-03-28
+CUST00823,Susan Kim,Small Business,East,Germany,2023-02-01
+CUST00824,James Chen,Consumer,Central,Australia,2022-02-25
+CUST00825,Fatima Moore,Corporate,East,Canada,2024-05-31
+CUST00826,Priya Thompson,Consumer,South,USA,2023-07-14
+CUST00827,Isha Williams,Consumer,South,Canada,2022-07-01
+CUST00828,Richard Johnson,Consumer,Central,USA,2022-05-03
+CUST00829,Charles Singh,Consumer,East,UK,2022-06-14
+CUST00830,Mary Jones,Small Business,Central,USA,2022-06-08
+CUST00831,Karen Nguyen,Corporate,West,Canada,2023-10-03
+CUST00832,Barbara Williams,Corporate,East,India,2023-07-18
+CUST00833,Thomas Williams,Corporate,South,UK,2022-07-08
+CUST00834,Richard Williams,Consumer,South,India,2023-07-04
+CUST00835,Barbara Martinez,Consumer,Central,India,2022-12-06
+CUST00836,Ahmed Wang,Small Business,North,USA,2023-07-29
+CUST00837,Joseph Davis,Small Business,Central,Germany,2022-12-21
+CUST00838,Mary Patel,Small Business,West,Germany,2022-09-07
+CUST00839,Richard Rodriguez,Consumer,East,USA,2022-04-27
+CUST00840,Ahmed Wang,Consumer,Central,UK,2023-06-14
+CUST00841,Elizabeth Ali,Corporate,East,India,2022-02-14
+CUST00842,Jennifer Wang,Consumer,North,India,2022-04-09
+CUST00843,Isha Sharma,Corporate,West,Australia,2022-08-04
+CUST00844,Sarah Nguyen,Corporate,West,India,2022-07-30
+CUST00845,Priya Patel,Consumer,West,Canada,2022-03-15
+CUST00846,Robert Williams,Consumer,East,India,2022-02-08
+CUST00847,Ahmed Davis,Small Business,West,UK,2023-08-12
+CUST00848,Richard Thomas,Consumer,West,India,2023-10-08
+CUST00849,James Sharma,Corporate,North,Canada,2023-07-02
+CUST00850,Mary Khan,Corporate,East,Germany,2023-08-23
+CUST00851,Elizabeth Kim,Corporate,Central,USA,2022-04-19
+CUST00852,Sofia Moore,Consumer,North,UK,2024-02-23
+CUST00853,Linda Jones,Corporate,Central,USA,2023-07-01
+CUST00854,John Martinez,Corporate,East,Germany,2023-10-12
+CUST00855,Sarah Singh,Consumer,North,USA,2022-01-12
+CUST00856,Karen Taylor,Consumer,North,USA,2023-08-10
+CUST00857,Priya Ali,Corporate,South,UK,2024-02-06
+CUST00858,Fatima Martin,Consumer,South,USA,2023-10-24
+CUST00859,David Miller,Consumer,Central,Australia,2024-05-04
+CUST00860,Wei Silva,Small Business,Central,UK,2024-05-21
+CUST00861,Robert Martinez,Corporate,East,USA,2023-07-17
+CUST00862,Charles Jackson,Small Business,East,USA,2024-01-14
+CUST00863,Linda Brown,Consumer,North,Germany,2023-11-03
+CUST00864,Jessica Moore,Consumer,East,India,2022-11-22
+CUST00865,Charles Perez,Consumer,East,Germany,2022-06-06
+CUST00866,James Wilson,Consumer,South,Canada,2022-06-22
+CUST00867,Susan Rodriguez,Corporate,South,India,2023-10-19
+CUST00868,Carlos Jackson,Consumer,East,Canada,2022-12-06
+CUST00869,Sarah Brown,Consumer,Central,USA,2023-05-14
+CUST00870,Fatima Nguyen,Consumer,Central,USA,2022-10-15
+CUST00871,Carlos Sharma,Consumer,North,Australia,2024-01-22
+CUST00872,Thomas Sharma,Consumer,Central,India,2024-05-19
+CUST00873,Charles Miller,Small Business,Central,USA,2024-02-27
+CUST00874,Jessica Sharma,Corporate,East,UK,2023-07-07
+CUST00875,Charles Chen,Small Business,South,UK,2024-03-01
+CUST00876,Robert Taylor,Consumer,North,India,2023-06-07
+CUST00877,Mei Thompson,Corporate,Central,USA,2024-05-18
+CUST00878,Jennifer Perez,Small Business,South,Canada,2022-06-13
+CUST00879,Barbara Johnson,Consumer,West,USA,2023-05-11
+CUST00880,Barbara Davis,Consumer,South,India,2022-09-28
+CUST00881,Barbara Taylor,Consumer,West,Australia,2024-03-21
+CUST00882,Aarav Wilson,Consumer,Central,India,2022-02-10
+CUST00883,Ahmed Chen,Consumer,Central,India,2022-10-08
+CUST00884,Aarav Taylor,Consumer,North,India,2023-01-21
+CUST00885,Sofia Davis,Consumer,East,Australia,2023-01-21
+CUST00886,Jessica Kim,Consumer,Central,USA,2022-12-20
+CUST00887,Joseph Garcia,Consumer,Central,India,2022-05-23
+CUST00888,John Garcia,Consumer,Central,Canada,2022-08-05
+CUST00889,Isha Davis,Consumer,East,Canada,2022-05-02
+CUST00890,Isha Jackson,Consumer,Central,USA,2023-05-09
+CUST00891,Susan Smith,Consumer,South,India,2024-05-03
+CUST00892,John Sharma,Consumer,Central,USA,2022-06-14
+CUST00893,David Silva,Consumer,West,India,2022-06-20
+CUST00894,Aarav Smith,Small Business,East,Germany,2023-08-01
+CUST00895,Joseph Thompson,Small Business,West,USA,2022-08-10
+CUST00896,Susan Thompson,Consumer,Central,Australia,2024-04-30
+CUST00897,Karen Patel,Consumer,South,Canada,2022-07-06
+CUST00898,Sofia Moore,Consumer,North,USA,2022-12-17
+CUST00899,John Brown,Consumer,Central,Australia,2023-01-30
+CUST00900,Isha Thomas,Corporate,Central,USA,2023-06-01
+CUST00901,Carlos Thompson,Consumer,Central,India,2023-05-03
+CUST00902,Robert Jackson,Corporate,Central,India,2022-05-01
+CUST00903,Carlos Wang,Corporate,West,India,2022-01-02
+CUST00904,Fatima Johnson,Corporate,West,USA,2023-01-15
+CUST00905,Jessica Kim,Corporate,East,India,2024-04-01
+CUST00906,Sofia Wang,Corporate,Central,USA,2024-01-30
+CUST00907,David Jackson,Corporate,North,USA,2022-05-18
+CUST00908,Sarah Thomas,Consumer,North,Canada,2024-06-16
+CUST00909,James Perez,Consumer,Central,USA,2024-03-19
+CUST00910,Michael Khan,Corporate,West,UK,2023-11-02
+CUST00911,Susan Sharma,Consumer,East,Australia,2022-06-08
+CUST00912,Charles Anderson,Corporate,West,Canada,2023-03-10
+CUST00913,Sarah Kim,Consumer,South,UK,2023-02-28
+CUST00914,Jessica Rodriguez,Small Business,Central,USA,2023-07-23
+CUST00915,Richard Chen,Consumer,North,Canada,2023-12-24
+CUST00916,Mei Khan,Small Business,North,USA,2023-04-03
+CUST00917,Mei Wilson,Corporate,Central,India,2023-02-15
+CUST00918,Mary Garcia,Consumer,North,Australia,2023-12-25
+CUST00919,John Jackson,Small Business,West,USA,2024-04-23
+CUST00920,Linda Anderson,Consumer,North,Canada,2022-09-27
+CUST00921,Karen Sharma,Consumer,Central,USA,2023-02-15
+CUST00922,Ahmed Garcia,Corporate,West,USA,2024-03-03
+CUST00923,Isha Silva,Corporate,East,USA,2024-05-20
+CUST00924,Karen Martin,Consumer,South,India,2024-03-13
+CUST00925,Mary Anderson,Consumer,North,Germany,2023-11-22
+CUST00926,David Wang,Consumer,West,UK,2022-03-30
+CUST00927,Thomas Smith,Corporate,North,Germany,2022-07-25
+CUST00928,Elizabeth Chen,Corporate,Central,USA,2023-07-17
+CUST00929,David Davis,Corporate,South,UK,2024-04-15
+CUST00930,Charles Smith,Consumer,West,India,2023-02-18
+CUST00931,Robert Martin,Consumer,North,Australia,2023-07-27
+CUST00932,Carlos Lee,Corporate,Central,USA,2022-09-21
+CUST00933,Richard Perez,Consumer,South,Canada,2023-03-30
+CUST00934,Joseph Patel,Consumer,Central,Australia,2024-03-05
+CUST00935,Patricia Rodriguez,Consumer,South,India,2023-05-09
+CUST00936,Mei Wilson,Consumer,East,India,2022-08-24
+CUST00937,Rohan Nguyen,Consumer,East,USA,2022-01-10
+CUST00938,Priya Nguyen,Consumer,Central,Germany,2023-11-21
+CUST00939,William Anderson,Consumer,Central,USA,2023-05-03
+CUST00940,Isha Silva,Small Business,West,Canada,2024-02-04
+CUST00941,Priya Davis,Small Business,South,USA,2022-08-29
+CUST00942,Linda Nguyen,Corporate,South,Canada,2024-05-04
+CUST00943,Sofia Williams,Corporate,West,India,2022-05-03
+CUST00944,Fatima Lee,Small Business,West,UK,2024-02-22
+CUST00945,Jessica Ali,Small Business,Central,Australia,2022-11-19
+CUST00946,Jennifer Wang,Small Business,East,UK,2023-05-18
+CUST00947,Charles Jones,Consumer,West,UK,2024-02-08
+CUST00948,Mary Martin,Consumer,South,UK,2023-07-08
+CUST00949,Rohan Martin,Consumer,North,USA,2022-05-04
+CUST00950,Richard Perez,Consumer,East,India,2022-08-04
+CUST00951,Jennifer Lee,Consumer,East,UK,2022-09-23
+CUST00952,William Anderson,Consumer,West,USA,2023-09-20
+CUST00953,Wei Anderson,Consumer,West,USA,2023-12-19
+CUST00954,Charles Jones,Small Business,South,Australia,2022-07-04
+CUST00955,David Kim,Consumer,West,Australia,2024-01-09
+CUST00956,John Kim,Small Business,South,UK,2022-07-20
+CUST00957,Jennifer Thomas,Consumer,Central,India,2022-01-10
+CUST00958,Mei Jackson,Consumer,Central,Australia,2022-11-20
+CUST00959,Richard Brown,Corporate,North,USA,2022-02-18
+CUST00960,Jessica Nguyen,Corporate,West,Canada,2022-09-18
+CUST00961,Barbara Anderson,Consumer,East,USA,2022-09-24
+CUST00962,Patricia Anderson,Small Business,Central,USA,2023-02-26
+CUST00963,Aarav Sharma,Consumer,East,UK,2023-08-13
+CUST00964,Thomas Jackson,Corporate,West,Australia,2023-11-21
+CUST00965,Karen Martinez,Consumer,South,Australia,2023-01-26
+CUST00966,Mei Silva,Consumer,Central,India,2023-10-18
+CUST00967,Sofia Williams,Consumer,East,USA,2024-05-19
+CUST00968,Aarav Martinez,Corporate,Central,India,2022-11-21
+CUST00969,Carlos Moore,Corporate,East,Canada,2022-10-05
+CUST00970,Joseph Thomas,Consumer,North,USA,2023-06-18
+CUST00971,Isha Rodriguez,Small Business,North,USA,2022-08-29
+CUST00972,Patricia Brown,Consumer,West,India,2023-02-11
+CUST00973,Wei Taylor,Consumer,North,USA,2022-01-27
+CUST00974,John Williams,Corporate,West,USA,2023-09-25
+CUST00975,Priya Martinez,Consumer,South,USA,2022-09-11
+CUST00976,Jennifer Smith,Consumer,East,Australia,2024-05-08
+CUST00977,Fatima Jackson,Consumer,Central,Germany,2022-11-30
+CUST00978,Joseph Jones,Small Business,Central,USA,2023-07-16
+CUST00979,Joseph Sharma,Corporate,Central,UK,2023-09-04
+CUST00980,Aarav Lee,Consumer,East,UK,2023-10-18
+CUST00981,Mei Williams,Consumer,East,UK,2022-08-21
+CUST00982,Elizabeth Smith,Consumer,South,USA,2022-06-09
+CUST00983,Sarah Smith,Corporate,West,Germany,2023-04-26
+CUST00984,Elizabeth Smith,Corporate,East,India,2023-05-04
+CUST00985,James Lee,Consumer,West,Australia,2024-03-26
+CUST00986,Richard Davis,Consumer,West,Australia,2023-03-24
+CUST00987,David Williams,Consumer,South,India,2022-08-14
+CUST00988,Sofia Thompson,Corporate,East,USA,2024-03-30
+CUST00989,Sarah Kim,Consumer,South,Australia,2024-01-31
+CUST00990,John Martinez,Consumer,West,India,2022-07-06
+CUST00991,Rohan Thompson,Consumer,East,USA,2022-10-06
+CUST00992,Sarah Smith,Consumer,North,USA,2022-02-20
+CUST00993,Rohan Moore,Corporate,South,USA,2022-05-09
+CUST00994,Jessica Miller,Consumer,East,Canada,2022-01-16
+CUST00995,Barbara Moore,Corporate,North,USA,2023-05-26
+CUST00996,Wei Jones,Consumer,West,USA,2024-05-13
+CUST00997,Jennifer Miller,Small Business,East,Australia,2023-04-27
+CUST00998,James Brown,Small Business,South,UK,2024-04-28
+CUST00999,Linda Chen,Small Business,South,UK,2023-03-30
+CUST01000,Patricia Martin,Corporate,South,UK,2024-02-29
+CUST01001,Elizabeth Silva,Consumer,North,Canada,2023-11-29
+CUST01002,Thomas Brown,Consumer,East,USA,2023-07-17
+CUST01003,Fatima Patel,Consumer,North,USA,2022-02-23
+CUST01004,William Smith,Consumer,East,India,2023-03-21
+CUST01005,Mei Davis,Consumer,North,India,2023-02-10
+CUST01006,Jessica Khan,Consumer,East,Canada,2023-12-09
+CUST01007,Jennifer Jackson,Consumer,Central,USA,2022-09-12
+CUST01008,Aarav Johnson,Consumer,South,Canada,2024-02-17
+CUST01009,Patricia Jones,Consumer,East,Germany,2024-03-21
+CUST01010,Aarav Wang,Consumer,West,Canada,2024-03-18
+CUST01011,Rohan Taylor,Consumer,South,USA,2022-01-22
+CUST01012,Jessica Khan,Consumer,East,India,2022-02-10
+CUST01013,Michael Perez,Consumer,East,USA,2023-05-17
+CUST01014,David Singh,Corporate,Central,USA,2023-04-25
+CUST01015,John Moore,Consumer,East,India,2023-06-28
+CUST01016,James Wang,Corporate,West,Canada,2023-04-10
+CUST01017,Karen Singh,Consumer,Central,USA,2022-01-20
+CUST01018,Robert Patel,Small Business,West,USA,2024-01-09
+CUST01019,Jessica Wang,Consumer,Central,USA,2023-12-01
+CUST01020,Aarav Wilson,Consumer,Central,India,2023-02-24
+CUST01021,Ahmed Jones,Consumer,North,USA,2022-02-14
+CUST01022,Michael Brown,Consumer,West,India,2023-05-13
+CUST01023,Karen Khan,Consumer,North,UK,2023-06-23
+CUST01024,Rohan Williams,Consumer,South,India,2023-09-13
+CUST01025,Robert Moore,Corporate,North,UK,2024-05-02
+CUST01026,Carlos Thomas,Corporate,North,Australia,2024-02-01
+CUST01027,Thomas Johnson,Corporate,East,USA,2022-09-30
+CUST01028,Thomas Brown,Consumer,South,India,2022-08-10
+CUST01029,Michael Martin,Corporate,Central,India,2022-07-14
+CUST01030,Sarah Chen,Consumer,North,Canada,2022-07-03
+CUST01031,Barbara Patel,Consumer,West,Australia,2023-08-14
+CUST01032,Mei Garcia,Consumer,Central,USA,2022-06-20
+CUST01033,Sarah Thompson,Consumer,East,Germany,2022-06-11
+CUST01034,William Singh,Consumer,West,Australia,2023-07-18
+CUST01035,Karen Davis,Consumer,South,UK,2022-11-28
+CUST01036,Sofia Chen,Consumer,West,UK,2023-07-18
+CUST01037,James Chen,Consumer,East,India,2023-02-11
+CUST01038,John Ali,Consumer,East,Germany,2023-06-15
+CUST01039,Fatima Wilson,Consumer,East,Germany,2022-08-08
+CUST01040,Sarah Perez,Small Business,South,USA,2023-06-08
+CUST01041,Barbara Jones,Consumer,East,Australia,2023-04-17
+CUST01042,Linda Rodriguez,Corporate,North,India,2022-09-13
+CUST01043,Sofia Miller,Corporate,East,Canada,2023-08-06
+CUST01044,Jessica Nguyen,Small Business,Central,Australia,2022-06-27
+CUST01045,Karen Sharma,Consumer,Central,UK,2022-04-08
+CUST01046,Mary Silva,Corporate,East,Australia,2024-03-09
+CUST01047,Susan Silva,Small Business,South,Canada,2023-03-21
+CUST01048,Karen Silva,Consumer,West,USA,2024-05-19
+CUST01049,Mary Wilson,Consumer,South,USA,2023-06-21
+CUST01050,Linda Jones,Consumer,West,Germany,2023-12-16
+CUST01051,Karen Perez,Consumer,South,UK,2024-02-10
+CUST01052,Richard Jones,Consumer,North,UK,2024-03-16
+CUST01053,Mary Lee,Consumer,North,UK,2024-02-03
+CUST01054,Wei Khan,Consumer,South,UK,2023-03-21
+CUST01055,Jessica Taylor,Corporate,South,India,2022-07-22
+CUST01056,Thomas Davis,Consumer,East,Canada,2024-01-24
+CUST01057,Isha Silva,Consumer,North,India,2022-11-28
+CUST01058,Barbara Anderson,Consumer,East,India,2023-03-10
+CUST01059,Wei Martinez,Consumer,East,India,2022-01-25
+CUST01060,Joseph Thompson,Consumer,North,Germany,2024-04-02
+CUST01061,Michael Patel,Consumer,North,USA,2022-08-28
+CUST01062,Linda Thompson,Small Business,East,USA,2022-02-25
+CUST01063,Mei Brown,Consumer,West,USA,2023-12-12
+CUST01064,Priya Lee,Consumer,Central,India,2022-08-03
+CUST01065,Sarah Jackson,Corporate,South,India,2022-09-22
+CUST01066,James Taylor,Consumer,Central,USA,2023-11-16
+CUST01067,Mary Martinez,Consumer,Central,USA,2022-06-24
+CUST01068,Aarav Smith,Consumer,East,India,2023-04-22
+CUST01069,Barbara Singh,Consumer,East,Australia,2023-11-07
+CUST01070,Richard Davis,Small Business,Central,Germany,2023-10-27
+CUST01071,Carlos Wilson,Consumer,Central,India,2022-04-12
+CUST01072,Michael Martin,Small Business,Central,Germany,2022-07-10
+CUST01073,Mary Davis,Small Business,East,USA,2022-01-23
+CUST01074,Priya Garcia,Consumer,East,UK,2023-02-07
+CUST01075,Linda Martin,Consumer,North,India,2022-11-06
+CUST01076,Richard Ali,Small Business,North,Germany,2024-06-18
+CUST01077,Linda Jones,Consumer,West,India,2022-10-14
+CUST01078,Priya Taylor,Consumer,Central,Australia,2022-03-31
+CUST01079,Linda Thomas,Consumer,South,UK,2023-12-04
+CUST01080,Sofia Thompson,Consumer,Central,USA,2022-11-16
+CUST01081,John Perez,Consumer,South,Australia,2023-10-31
+CUST01082,Rohan Khan,Small Business,South,UK,2022-11-13
+CUST01083,John Sharma,Small Business,South,USA,2024-02-28
+CUST01084,Sarah Chen,Consumer,East,Australia,2023-07-25
+CUST01085,Priya Smith,Corporate,West,Germany,2022-05-30
+CUST01086,Joseph Chen,Small Business,East,USA,2022-11-07
+CUST01087,Patricia Jones,Consumer,Central,India,2022-07-12
+CUST01088,Charles Thompson,Consumer,South,USA,2023-09-13
+CUST01089,Barbara Williams,Corporate,West,USA,2022-01-27
+CUST01090,Karen Jackson,Corporate,East,USA,2024-05-16
+CUST01091,Jessica Jackson,Consumer,South,USA,2023-02-01
+CUST01092,Wei Smith,Small Business,West,USA,2023-02-23
+CUST01093,Michael Wang,Consumer,South,Germany,2023-11-19
+CUST01094,Fatima Thompson,Consumer,East,Australia,2023-03-26
+CUST01095,Susan Taylor,Corporate,Central,Canada,2022-09-10
+CUST01096,Priya Wilson,Consumer,Central,India,2023-01-25
+CUST01097,Aarav Ali,Corporate,North,India,2023-06-22
+CUST01098,Joseph Nguyen,Small Business,South,India,2023-04-08
+CUST01099,Priya Johnson,Consumer,Central,Canada,2023-02-10
+CUST01100,Michael Martinez,Consumer,East,Canada,2022-02-20
+CUST01101,Joseph Garcia,Consumer,Central,Germany,2022-10-20
+CUST01102,Thomas Ali,Consumer,West,USA,2023-12-08
+CUST01103,Patricia Garcia,Corporate,Central,USA,2023-05-28
+CUST01104,William Moore,Consumer,West,India,2023-02-28
+CUST01105,Carlos Miller,Small Business,North,USA,2023-12-31
+CUST01106,Aarav Silva,Corporate,South,Canada,2023-12-10
+CUST01107,Robert Brown,Corporate,East,USA,2022-05-07
+CUST01108,Richard Chen,Corporate,Central,India,2023-12-26
+CUST01109,Richard Lee,Consumer,South,Germany,2022-06-13
+CUST01110,Fatima Patel,Small Business,South,Australia,2023-08-03
+CUST01111,Wei Khan,Consumer,East,USA,2022-07-03
+CUST01112,Joseph Martinez,Corporate,North,Australia,2024-02-27
+CUST01113,James Thompson,Corporate,North,UK,2022-07-27
+CUST01114,Jessica Lee,Corporate,Central,Australia,2024-05-25
+CUST01115,Michael Perez,Corporate,West,UK,2022-09-01
+CUST01116,Karen Thompson,Consumer,Central,USA,2022-03-23
+CUST01117,Sarah Nguyen,Corporate,North,USA,2023-10-06
+CUST01118,Aarav Anderson,Consumer,North,India,2022-02-26
+CUST01119,Karen Martinez,Consumer,North,USA,2024-05-08
+CUST01120,Jennifer Garcia,Corporate,Central,India,2023-03-03
+CUST01121,Karen Perez,Corporate,South,Germany,2023-12-18
+CUST01122,Charles Anderson,Small Business,North,Canada,2024-02-07
+CUST01123,Barbara Ali,Consumer,North,Canada,2022-11-27
+CUST01124,Sarah Williams,Consumer,South,USA,2024-05-13
+CUST01125,David Wilson,Consumer,Central,USA,2024-05-30
+CUST01126,Karen Johnson,Consumer,Central,Germany,2022-08-03
+CUST01127,Priya Khan,Corporate,East,UK,2023-05-11
+CUST01128,William Rodriguez,Consumer,Central,UK,2024-05-18
+CUST01129,Karen Perez,Consumer,West,UK,2022-05-13
+CUST01130,Carlos Thompson,Consumer,East,Germany,2022-07-04
+CUST01131,Patricia Smith,Consumer,North,Canada,2022-01-02
+CUST01132,Mei Thompson,Small Business,West,USA,2022-08-01
+CUST01133,Sarah Kim,Corporate,North,India,2022-12-25
+CUST01134,Elizabeth Rodriguez,Corporate,East,USA,2023-12-08
+CUST01135,William Wang,Consumer,East,USA,2023-07-18
+CUST01136,Charles Thompson,Small Business,South,USA,2024-01-12
+CUST01137,William Silva,Corporate,West,Canada,2024-05-03
+CUST01138,John Jackson,Consumer,West,Australia,2023-10-24
+CUST01139,Carlos Wilson,Consumer,West,Germany,2023-07-04
+CUST01140,Ahmed Martin,Consumer,East,India,2022-02-27
+CUST01141,Michael Perez,Corporate,East,USA,2022-01-20
+CUST01142,David Nguyen,Consumer,West,India,2022-06-02
+CUST01143,Jennifer Perez,Corporate,South,India,2024-05-12
+CUST01144,Mei Wang,Consumer,East,Canada,2024-06-04
+CUST01145,Susan Williams,Consumer,South,UK,2022-10-06
+CUST01146,Elizabeth Miller,Consumer,South,USA,2024-04-29
+CUST01147,Mary Wang,Consumer,North,UK,2024-03-14
+CUST01148,Mei Jackson,Small Business,South,USA,2022-01-26
+CUST01149,Priya Singh,Consumer,East,USA,2023-05-11
+CUST01150,Patricia Nguyen,Small Business,Central,India,2024-06-11
+CUST01151,Michael Chen,Consumer,West,Canada,2022-05-16
+CUST01152,Patricia Smith,Consumer,North,India,2023-06-19
+CUST01153,Fatima Williams,Consumer,North,USA,2023-09-01
+CUST01154,Isha Chen,Consumer,Central,Canada,2024-02-24
+CUST01155,Carlos Miller,Consumer,South,USA,2023-10-17
+CUST01156,William Wang,Consumer,North,USA,2023-06-30
+CUST01157,David Brown,Consumer,Central,India,2022-06-11
+CUST01158,Michael Lee,Consumer,East,USA,2022-04-15
+CUST01159,Mei Martinez,Consumer,South,USA,2023-12-23
+CUST01160,Carlos Wilson,Consumer,North,USA,2023-09-20
+CUST01161,Carlos Patel,Consumer,West,USA,2023-04-28
+CUST01162,Richard Garcia,Corporate,Central,India,2023-03-13
+CUST01163,Rohan Moore,Corporate,East,USA,2023-12-08
+CUST01164,Rohan Wang,Corporate,Central,USA,2022-07-22
+CUST01165,Wei Moore,Consumer,North,Australia,2024-02-13
+CUST01166,Joseph Brown,Consumer,West,UK,2023-12-17
+CUST01167,John Singh,Small Business,East,Germany,2022-08-18
+CUST01168,Jennifer Khan,Small Business,East,Canada,2023-02-06
+CUST01169,Joseph Jackson,Consumer,West,USA,2022-11-29
+CUST01170,Joseph Singh,Consumer,East,India,2023-05-06
+CUST01171,Thomas Brown,Consumer,North,USA,2022-05-11
+CUST01172,Robert Kim,Consumer,West,UK,2023-10-28
+CUST01173,Linda Thompson,Consumer,South,Germany,2023-02-28
+CUST01174,Robert Wilson,Consumer,Central,UK,2023-01-29
+CUST01175,Charles Kim,Consumer,South,USA,2023-03-22
+CUST01176,Robert Chen,Small Business,Central,Australia,2023-11-17
+CUST01177,Charles Thompson,Consumer,Central,USA,2022-04-28
+CUST01178,Jennifer Martinez,Small Business,North,India,2023-04-01
+CUST01179,Ahmed Thompson,Corporate,West,USA,2023-12-03
+CUST01180,Isha Johnson,Consumer,South,Australia,2023-10-23
+CUST01181,Aarav Kim,Consumer,South,India,2024-02-13
+CUST01182,Sarah Martinez,Consumer,Central,UK,2023-04-09
+CUST01183,Isha Ali,Consumer,Central,Canada,2022-07-30
+CUST01184,Elizabeth Silva,Small Business,West,Canada,2023-11-27
+CUST01185,Robert Perez,Consumer,Central,UK,2022-12-19
+CUST01186,Fatima Martinez,Consumer,Central,Germany,2022-05-11
+CUST01187,Rohan Lee,Corporate,East,USA,2022-01-01
+CUST01188,Fatima Smith,Consumer,Central,UK,2022-10-16
+CUST01189,Rohan Taylor,Consumer,West,India,2022-11-22
+CUST01190,Jennifer Jackson,Consumer,Central,UK,2023-11-10
+CUST01191,Ahmed Thomas,Consumer,South,USA,2023-01-04
+CUST01192,Aarav Smith,Consumer,West,India,2022-03-15
+CUST01193,Robert Jones,Corporate,West,Australia,2022-05-20
+CUST01194,Rohan Thompson,Small Business,Central,USA,2024-03-18
+CUST01195,Susan Lee,Corporate,West,UK,2023-06-06
+CUST01196,Susan Thompson,Consumer,West,Australia,2022-07-10
+CUST01197,Rohan Martin,Consumer,Central,India,2022-08-31
+CUST01198,Mary Perez,Consumer,East,USA,2022-02-04
+CUST01199,Rohan Williams,Consumer,Central,Germany,2023-05-09
+CUST01200,Wei Rodriguez,Consumer,North,India,2024-02-08
